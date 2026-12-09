@@ -16,7 +16,7 @@ export default function BlogEditorialBento() {
           </p>
           <h2
             id="explore-architectural-solar-heading"
-            className="mt-3 text-balance text-3xl font-semibold tracking-tight text-[var(--foreground)] md:text-4xl"
+            className="mt-3 text-balance text-3xl font-semibold tracking-tight md:text-4xl text-white"
           >
             Explore Architectural Solar Blog
           </h2>

@@ -80,7 +80,7 @@ export default function HomePlanningBento() {
           <p className="text-sm font-medium text-primary">Planning Paths</p>
           <h2
             id="planning-paths-heading"
-            className="mt-2 text-balance text-3xl font-semibold tracking-tight text-foreground md:text-4xl"
+            className="mt-2 text-balance text-3xl font-semibold tracking-tight md:text-4xl text-white"
           >
             Explore Architectural Solar In Austin
           </h2>

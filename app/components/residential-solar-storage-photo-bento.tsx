@@ -14,7 +14,7 @@ export default function ResidentialSolarStoragePhotoBento() {
           </p>
           <h2
             id="residential-systems-heading"
-            className="mt-3 text-balance text-3xl font-semibold tracking-tight text-[var(--foreground)] md:text-4xl"
+            className="mt-3 text-balance text-3xl font-semibold tracking-tight md:text-4xl text-white"
           >
             Explore Architectural Solar and Home Storage
           </h2>

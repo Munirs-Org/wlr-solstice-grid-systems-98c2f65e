@@ -36,7 +36,7 @@ export default function ProjectsProjectEditorials() {
           <p className="text-sm font-medium text-[var(--primary)]">Projects</p>
           <h2
             id="explore-projects-heading"
-            className="mt-3 text-balance text-3xl font-semibold tracking-tight text-[var(--foreground)] md:text-4xl"
+            className="mt-3 text-balance text-3xl font-semibold tracking-tight md:text-4xl text-white"
           >
             Explore Architectural Solar Projects
           </h2>

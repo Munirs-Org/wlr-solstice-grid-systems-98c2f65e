@@ -42,11 +42,11 @@ export default function ServiceAreasServiceAreaList() {
         </p>
         <h2
           id="covered-cities-heading"
-          className="mt-2 text-balance text-3xl font-semibold text-[var(--foreground)] md:text-4xl"
+          className="mt-2 text-balance text-3xl font-semibold md:text-4xl text-white"
         >
           Explore Architectural Solar Service Areas
         </h2>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--muted-foreground)]">
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-white">
           Solstice Grid Systems designs and installs architectural solar and
           battery storage across the greater Austin region. Each area page
           outlines how we plan around local roofs, permitting, and utility
