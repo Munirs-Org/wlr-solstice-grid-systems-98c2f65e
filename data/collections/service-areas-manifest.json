@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T20:50:07.614Z",
+  "posts": [
+    {
+      "id": "078f353f-0c86-4b6b-a058-9dfade355f94",
+      "title": "Austin, TX",
+      "slug": "austin-tx",
+      "url": "/service-areas/austin-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar roof arrays and whole-home battery storage engineered for Austin properties.",
+      "featuredImageUrl": "/assets/cpt/a9182396dd891856.webp",
+      "updatedAt": "2026-12-09T20:46:51.844Z"
+    },
+    {
+      "id": "9c02fcd3-5af3-4148-949e-8fd5b5b012b2",
+      "title": "West Lake Hills",
+      "slug": "west-lake-hills",
+      "url": "/service-areas/west-lake-hills",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom solar roof arrays and whole-home battery storage engineered for West Lake Hills architecture.",
+      "featuredImageUrl": "/assets/cpt/0ad95ac6fadc1c60.webp",
+      "updatedAt": "2026-12-09T20:47:02.287Z"
+    },
+    {
+      "id": "e03131bf-cc36-465e-95ae-8fb2ab9ee223",
+      "title": "Round Rock",
+      "slug": "round-rock",
+      "url": "/service-areas/round-rock",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar roof arrays and whole-home battery storage engineered for Round Rock properties.",
+      "featuredImageUrl": "/assets/cpt/3bcd489119e6833e.webp",
+      "updatedAt": "2026-12-09T20:46:49.537Z"
+    },
+    {
+      "id": "11a71150-aec5-44bb-bed9-91efbd18fee5",
+      "title": "Cedar Park",
+      "slug": "cedar-park",
+      "url": "/service-areas/cedar-park",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar roof arrays and whole-home battery storage, engineered for Cedar Park's modern homes and businesses.",
+      "featuredImageUrl": "/assets/cpt/19b1edf837e248b4.webp",
+      "updatedAt": "2026-12-09T20:47:45.975Z"
+    }
+  ]
+}

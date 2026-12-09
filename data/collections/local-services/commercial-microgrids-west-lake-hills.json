@@ -1,0 +1,293 @@
+{
+  "id": "017a50e5-d66d-4b35-8a9a-96d986a23b7b",
+  "title": "Commercial Microgrids in West Lake Hills",
+  "slug": "commercial-microgrids-west-lake-hills",
+  "primaryKeyword": "commercial microgrids in west lake hills",
+  "categoryId": "3f0948aa-0237-4039-94fd-6834328cd336",
+  "categoryName": "Commercial Microgrids",
+  "categorySlug": "commercial-microgrids",
+  "tags": [
+    "west-lake-hills",
+    "commercial-microgrids"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in West Lake Hills",
+      "buttonLink": "/contact?service=Commercial%20Microgrids%20in%20West%20Lake%20Hills",
+      "buttonText": "Book a Site Assessment",
+      "description": "Find out what a commercial microgrid could save your business. Schedule a site assessment with Solstice Grid Systems and receive a data-driven energy model for your property."
+    },
+    "faqs": [
+      {
+        "answer": "A commercial microgrid combines solar generation, battery storage, and intelligent controls that can island your building from the utility grid. Unlike standard solar, which shuts down during outages, a microgrid keeps critical loads powered automatically.",
+        "question": "What is a commercial microgrid and how does it differ from standard solar?"
+      },
+      {
+        "answer": "Most commercial projects move from signed proposal to energized system in three to six months, depending on permitting timelines, interconnection approval, and system complexity.",
+        "question": "How long does a commercial microgrid installation take in West Lake Hills?"
+      },
+      {
+        "answer": "Yes. Battery storage dispatches during peak-rate windows to flatten your demand profile, which can significantly reduce the demand-charge portion of a commercial utility bill. We model this with your actual interval data before installation.",
+        "question": "Can a microgrid lower my demand charges?"
+      },
+      {
+        "answer": "Yes. Solstice Grid Systems serves the greater Austin area, including Round Rock and surrounding communities. Visit our service area pages to confirm coverage for your location.",
+        "question": "Do you serve businesses outside West Lake Hills?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Commercial%20Microgrids%20in%20West%20Lake%20Hills",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Commercial Microgrids in West Lake Hills",
+      "subheadline": "Solstice Grid Systems designs and installs commercial microgrids in West Lake Hills that keep businesses powered through outages and peak-rate windows. Solar-plus-storage engineered for your property, not a template."
+    },
+    "slots": {
+      "internal_links": "Home (/), Contact (/contact), Commercial Microgrids in Round Rock (/local-services/commercial-microgrids-round-rock), West Lake Hills Service Area (/service-areas/west-lake-hills)"
+    },
+    "excerpt": "Solstice Grid Systems designs and installs commercial microgrids in West Lake Hills that keep businesses powered through outages and peak-rate windows. Solar-pl",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment & Load Study",
+          "stepNumber": 1,
+          "description": "We visit your West Lake Hills property, analyze interval utility data, and identify critical loads, solar capacity, and battery sizing requirements."
+        },
+        {
+          "title": "Engineering & Permitting",
+          "stepNumber": 2,
+          "description": "Our team produces stamped designs, models your financial returns, and manages all permitting and utility interconnection applications."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "We install the solar array, battery storage, and controls, then commission the system with full islanding and failover testing before handoff."
+        }
+      ],
+      "headline": "From Site Assessment to Energized Microgrid"
+    },
+    "features": [
+      {
+        "title": "Custom Solar-Plus-Storage Design",
+        "description": "Every commercial microgrid is engineered around your property's roof geometry, load profile, and resilience priorities, never a pre-packaged kit."
+      },
+      {
+        "title": "Whole-Facility Battery Storage",
+        "description": "Lithium battery systems sized for peak shaving and outage protection, with automatic islanding that keeps critical operations online."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Integrate EV charging into your microgrid architecture so fleet and customer charging stays powered and cost-optimized."
+      }
+    ],
+    "overview": [
+      "Commercial microgrids in West Lake Hills give business owners something the traditional grid cannot: energy independence. By pairing custom solar arrays with lithium battery storage and intelligent switching controls, a commercial microgrid keeps critical operations running during outages while cutting demand charges that inflate monthly utility bills.",
+      "Solstice Grid Systems approaches every West Lake Hills project with a site-first methodology. We model your load profiles, analyze interval utility data, and design a solar-plus-storage system sized to your actual consumption patterns, so the microgrid delivers measurable ROI rather than speculative savings.",
+      "The outcome is a resilient, code-compliant energy asset: reduced peak demand, backup power for essential loads, and a payback timeline validated with real numbers before construction begins. From EV microgrid integration to full commercial solar-plus-storage builds, every system is engineered, permitted, and commissioned by our in-house team."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Backup readiness for critical loads",
+            "value": "24/7"
+          },
+          {
+            "label": "Typical demand-charge reduction potential",
+            "value": "Up to 40%"
+          }
+        ],
+        "bullets": [
+          "Automatic islanding keeps critical systems online during grid outages",
+          "Peak shaving reduces demand charges during high-rate windows",
+          "Solar generation offsets daytime commercial consumption",
+          "Centralized monitoring gives owners real-time visibility into performance"
+        ],
+        "eyebrow": "The Baseline Problem",
+        "heading": "Why West Lake Hills Businesses Need Commercial Microgrids",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "West Lake Hills sits in a grid region where summer peak demand, storm-related outages, and rising commercial rates create real operational risk. A single extended outage can interrupt refrigeration, point-of-sale systems, security infrastructure, or climate control, and demand charges during peak windows can account for a significant share of a commercial utility bill.",
+          "A commercial microgrid addresses both problems at once. Solar generation offsets daytime consumption, battery storage shaves peak demand and carries essential loads through outages, and intelligent controls island your building from the grid automatically. The result is continuity of operations and a more predictable energy cost structure."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Solar array",
+              "On-site generation",
+              "Offsets daytime consumption"
+            ],
+            [
+              "Battery storage",
+              "Energy shifting and backup",
+              "Peak shaving and outage protection"
+            ],
+            [
+              "Microgrid controller",
+              "Islanding and dispatch",
+              "Automatic, seamless transitions"
+            ],
+            [
+              "Monitoring platform",
+              "Performance analytics",
+              "Real-time visibility and alerts"
+            ]
+          ],
+          "headers": [
+            "System Component",
+            "Function",
+            "Benefit"
+          ]
+        },
+        "bullets": [
+          "Load studies and interval data analysis before any equipment is specified",
+          "Lithium iron phosphate battery storage sized to your critical load profile",
+          "Automatic transfer switching with seamless grid-to-island transitions",
+          "Full permitting, interconnection, and commissioning managed in-house"
+        ],
+        "eyebrow": "Technical Architecture",
+        "heading": "How We Engineer a Commercial Solar-Plus-Storage Microgrid",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice Grid Systems microgrid begins with a detailed site assessment and interval data analysis. We map roof and ground-mount solar capacity, evaluate structural and electrical conditions, and identify which loads are critical versus deferrable. That analysis drives battery sizing, inverter selection, and switching architecture.",
+          "Construction follows a disciplined sequence: structural mounting, DC and AC electrical integration, battery cabinet installation, and controls programming. We handle permitting with local jurisdictions, coordinate utility interconnection, and commission the system with full islanding and failover testing before handoff."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Commissioning tests completed before handoff",
+            "value": "100%"
+          },
+          {
+            "label": "Performance reviews against modeled savings",
+            "value": "Quarterly"
+          }
+        ],
+        "bullets": [
+          "Documented energy model with validated payback timeline",
+          "As-built drawings and commissioning documentation at handoff",
+          "Quarterly performance reviews against the modeled baseline",
+          "Ongoing monitoring with proactive service alerts"
+        ],
+        "eyebrow": "Deliverables & Results",
+        "heading": "Measurable Outcomes From Your West Lake Hills Microgrid",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A completed commercial microgrid is more than hardware. Solstice Grid Systems delivers a documented energy model, as-built drawings, commissioning reports, and a monitoring dashboard your team can use to track generation, storage dispatch, and savings month over month.",
+          "Clients typically see immediate reductions in demand charges, meaningful offsets to energy consumption, and verified backup performance during the first grid event. We review production data with you quarterly to confirm the system is performing to the modeled baseline."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Demand load studies and interval data analysis, not rule-of-thumb sizing",
+          "True islanding capability, not backup-only battery configurations",
+          "Transparent financial modeling with your real utility data",
+          "In-house engineering, permitting, and commissioning teams"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing the Right Microgrid Partner in West Lake Hills",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not every solar installer builds true microgrids. When evaluating providers, ask whether they perform load studies, whether their battery systems support full islanding, and whether they model demand-charge savings with your actual interval data rather than generic assumptions.",
+          "Solstice Grid Systems answers all three with documented engineering. Our West Lake Hills proposals include system sizing rationale, financial modeling, and a clear scope for permitting and interconnection, so you can make a decision grounded in verified numbers instead of sales projections."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in West Lake Hills",
+        "href": "/service-areas/west-lake-hills",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "West Lake Hills",
+      "href": "/service-areas/west-lake-hills"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+  "seoMetadata": {
+    "h1": "Commercial Microgrids in West Lake Hills",
+    "firstH2": "Explore Commercial Microgrids In West Lake Hills",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/commercial-microgrids-west-lake-hills",
+        "name": "Commercial Microgrids in West Lake Hills",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover commercial microgrids in west lake hills with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+        "serviceType": "commercial microgrids in west lake hills"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is a commercial microgrid and how does it differ from standard solar?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A commercial microgrid combines solar generation, battery storage, and intelligent controls that can island your building from the utility grid. Unlike standard solar, which shuts down during outages, a microgrid keeps critical loads powered automatically.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a commercial microgrid installation take in West Lake Hills?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most commercial projects move from signed proposal to energized system in three to six months, depending on permitting timelines, interconnection approval, and system complexity.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can a microgrid lower my demand charges?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Battery storage dispatches during peak-rate windows to flatten your demand profile, which can significantly reduce the demand-charge portion of a commercial utility bill. We model this with your actual interval data before installation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve businesses outside West Lake Hills?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Solstice Grid Systems serves the greater Austin area, including Round Rock and surrounding communities. Visit our service area pages to confirm coverage for your location.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover commercial microgrids in west lake hills with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Commercial Microgrids In West Lake Hills: Solstice |...",
+    "keywordDensity": 2.1,
+    "primaryKeyword": "commercial microgrids in west lake hills",
+    "metaDescription": "Discover commercial microgrids in west lake hills with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T20:48:45.182Z"
+}

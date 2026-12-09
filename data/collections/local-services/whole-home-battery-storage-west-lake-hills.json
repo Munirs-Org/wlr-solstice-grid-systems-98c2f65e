@@ -1,0 +1,291 @@
+{
+  "id": "9b245c82-ada5-4355-8529-a6734030a636",
+  "title": "Whole Home Battery Storage in West Lake Hills",
+  "slug": "whole-home-battery-storage-west-lake-hills",
+  "primaryKeyword": "whole-home battery storage in west lake hills",
+  "categoryId": "126d9de1-d45e-47c8-9a64-ac0c519532be",
+  "categoryName": "Whole Home Battery Storage",
+  "categorySlug": "whole-home-battery-storage",
+  "tags": [
+    "west-lake-hills",
+    "whole-home-battery-storage"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your West Lake Hills Site Assessment",
+      "buttonLink": "/contact?service=Whole%20Home%20Battery%20Storage%20in%20West%20Lake%20Hills",
+      "buttonText": "Book a Site Assessment",
+      "description": "Get a free, no-obligation site assessment from Solstice Grid Systems. We'll analyze your loads, review your solar potential, and deliver a custom whole-home battery storage design with transparent pricing."
+    },
+    "faqs": [
+      {
+        "answer": "Runtime depends on capacity and consumption. A single 13–16 kWh module typically covers essential loads for 8–12 hours, while a 26–40+ kWh bank paired with solar can run a full home, including HVAC, for one to three days or indefinitely with daytime solar recharge.",
+        "question": "How long can a whole-home battery system power my West Lake Hills house?"
+      },
+      {
+        "answer": "No. Batteries can charge from the grid, but pairing storage with solar qualifies for the federal tax credit and provides indefinite recharge during extended outages, which is why most of our West Lake Hills clients choose solar-plus-storage.",
+        "question": "Do I need solar panels to install battery storage?"
+      },
+      {
+        "answer": "Once permits and utility interconnection are approved, physical installation typically takes one to three days. The full permitting process usually runs three to eight weeks depending on jurisdiction and utility review timelines.",
+        "question": "How long does installation take?"
+      },
+      {
+        "answer": "Yes, when the system is sized for it. We perform a load calculation that accounts for HVAC compressor surge requirements and design capacity and transfer switching accordingly, so whole-home backup including air conditioning is achievable.",
+        "question": "Can the battery run my air conditioning during an outage?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Whole%20Home%20Battery%20Storage%20in%20West%20Lake%20Hills",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Whole Home Battery Storage in West Lake Hills",
+      "subheadline": "Solstice Grid Systems designs and installs whole-home battery storage in West Lake Hills, pairing lithium capacity with architectural solar for seamless backup. Keep every circuit powered through outages, peak pricing, and grid events."
+    },
+    "slots": {
+      "ctaBanner": "Ready for reliable backup power? Book a site assessment with Solstice Grid Systems today.",
+      "heroTitle": "Whole Home Battery Storage in West Lake Hills",
+      "heroSubtitle": "Solstice Grid Systems designs, permits, and installs lithium battery storage built for West Lake Hills homes and businesses. Book a site assessment to get a system sized to your actual loads.",
+      "internalLinks": "Learn more at our homepage (/), reach out via /contact, explore whole-home battery storage in Round Rock (/local-services/whole-home-battery-storage-round-rock), or view our West Lake Hills service area page (/service-areas/west-lake-hills)."
+    },
+    "excerpt": "Solstice Grid Systems designs and installs whole-home battery storage in West Lake Hills, pairing lithium capacity with architectural solar for seamless backup.",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment & Load Analysis",
+          "stepNumber": 1,
+          "description": "We visit your property, audit your electrical panel and usage history, and model backup scenarios to determine the right capacity and configuration."
+        },
+        {
+          "title": "Engineering, Permitting & Interconnection",
+          "stepNumber": 2,
+          "description": "Our team produces stamped engineering documents, secures electrical permits, and files utility interconnection paperwork with Austin Energy on your behalf."
+        },
+        {
+          "title": "Installation, Commissioning & Support",
+          "stepNumber": 3,
+          "description": "Certified installers complete the system in one to three days, commission and test every circuit, and hand over monitoring access with ongoing local support."
+        }
+      ],
+      "headline": "Our West Lake Hills Installation Process"
+    },
+    "features": [
+      {
+        "title": "Custom-Sized Lithium Systems",
+        "description": "We size every battery bank from your real load data, not generic packages, ensuring true whole-home coverage for West Lake Hills properties."
+      },
+      {
+        "title": "Architectural Solar Integration",
+        "description": "Pair storage with custom solar roof arrays designed to complement your home's architecture while maximizing daily charge and outage runtime."
+      },
+      {
+        "title": "EV Microgrid Ready",
+        "description": "Integrate EV charging into your storage ecosystem so your vehicle charges from solar and stays part of your resilience plan."
+      }
+    ],
+    "overview": [
+      "Whole-home battery storage in West Lake Hills has become essential as Central Texas faces grid strain, severe summer demand, and increasingly frequent outage events. Solstice Grid Systems engineers lithium battery systems sized to each property's actual load profile, ensuring homeowners can run HVAC, refrigeration, well pumps, lighting, and EV charging without interruption when the utility grid goes down.",
+      "Our methodology begins with a detailed site assessment and energy audit. We analyze twelve months of usage data, panel capacity, roof geometry, and architectural constraints before specifying a single component. Every system we install in West Lake Hills is load-calculated, permit-ready, and designed to integrate cleanly with existing solar arrays or new custom architectural solar roof installations.",
+      "The measurable outcomes speak for themselves: clients typically achieve whole-home backup for 8 to 24+ hours of essential loads, meaningful reductions in peak-demand utility charges, and increased property value. With lithium iron phosphate chemistry, integrated monitoring, and a responsive local support team, Solstice Grid Systems delivers storage that performs for decades, not just seasons."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical whole-home backup runtime",
+            "value": "8–24+ hrs"
+          },
+          {
+            "label": "Automatic transfer switchover",
+            "value": "<50ms"
+          }
+        ],
+        "bullets": [
+          "Automatic, sub-second switchover during outages",
+          "Silent operation with no fuel, fumes, or maintenance",
+          "Solar recharge capability for multi-day resilience",
+          "Peak-shaving to reduce utility demand charges"
+        ],
+        "eyebrow": "The Local Challenge",
+        "heading": "Why West Lake Hills Homes Need Whole-Home Battery Storage",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "West Lake Hills sits in one of the most grid-sensitive corridors of the Austin metro. Mature tree canopy, severe thunderstorms, and summer peak demand create a perfect storm for outages and voltage instability. Homes here also tend to run high-consumption systems: multi-zone HVAC, pool equipment, EV chargers, and large square footage that makes even a brief outage disruptive and costly.",
+          "Portable generators are noisy, require fuel, and cannot power a modern home cleanly or automatically. A properly sized lithium battery system, by contrast, switches on in milliseconds, operates silently, requires zero maintenance, and pairs natively with solar to recharge itself indefinitely during extended grid events."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Single battery module",
+              "13–16 kWh",
+              "Essential loads, short outages"
+            ],
+            [
+              "Dual stacked modules",
+              "26–32 kWh",
+              "Whole-home backup, overnight HVAC"
+            ],
+            [
+              "Solar-plus-storage bank",
+              "40+ kWh",
+              "Multi-day autonomy, EV microgrid"
+            ]
+          ],
+          "headers": [
+            "Configuration",
+            "Capacity",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "LFP lithium chemistry rated for 6,000+ cycles",
+          "UL-listed hybrid inverters with automatic transfer",
+          "Stackable capacity from 13 kWh to 40+ kWh",
+          "Whole-home or load-managed critical circuit configurations"
+        ],
+        "eyebrow": "System Design",
+        "heading": "Technical Architecture: How We Size and Build Your Storage System",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice Grid installation starts with engineering, not equipment selection. We perform a full load calculation across your electrical panel, identify critical and whole-home circuits, and model your consumption against seasonal solar production. This determines whether a single battery module or a stacked multi-unit bank is required to achieve true whole-home coverage.",
+          "We specify lithium iron phosphate (LFP) chemistry for its thermal stability, long cycle life, and safety profile, then integrate it through a certified hybrid inverter or dedicated battery inverter with automatic transfer switching. For homes adding solar, our custom architectural roof arrays are designed to complement the home's lines while maximizing generation for daily charging and outage resilience."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical installation timeline",
+            "value": "1–3 days"
+          },
+          {
+            "label": "Battery warranty coverage",
+            "value": "10 years"
+          }
+        ],
+        "bullets": [
+          "Full permitting and utility interconnection management",
+          "One to three day professional installation",
+          "Real-time monitoring app and commissioning report",
+          "10-year battery warranty with local service support"
+        ],
+        "eyebrow": "Deliverables & Results",
+        "heading": "What Your West Lake Hills Installation Includes",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A complete Solstice Grid Systems project covers everything from permitting to power-on. We handle utility interconnection applications with Austin Energy, structural review, electrical permitting, and all inspections, so the process stays hands-off for you. Installations are typically completed in one to three days once permits are approved.",
+          "Post-installation, you receive app-based monitoring showing real-time state of charge, solar production, and grid status, plus a documented commissioning report and warranty registration. Our local support team remains available for annual health checks, firmware updates, and any expansion, whether that means adding battery capacity or integrating EV microgrid charging later."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Whole-home backup vs. critical-load sizing tradeoffs",
+          "Capacity headroom for EVs and future electrification",
+          "Solar pairing for indefinite outage runtime",
+          "Federal tax credit eligibility on solar-paired storage"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing the Right Battery Storage Configuration",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not every home needs the same system. If your priority is outage resilience for the whole house, including air conditioning, we design for full-load transfer with sufficient capacity to run HVAC compressors through startup surges. If your goal is primarily bill reduction with backup as a bonus, a smaller bank paired with solar and load management delivers faster payback.",
+          "Homes with EVs, pools, or planned electrification should plan capacity headroom from day one. Our site assessment models your future load growth so your system scales without redesign, and we can integrate EV microgrid charging so your vehicle becomes part of your home's resilience strategy rather than a liability during an outage."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in West Lake Hills",
+        "href": "/service-areas/west-lake-hills",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "West Lake Hills",
+      "href": "/service-areas/west-lake-hills"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+  "seoMetadata": {
+    "h1": "Whole Home Battery Storage in West Lake Hills",
+    "firstH2": "Explore Whole Home Battery Storage in West Lake Hills",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/whole-home-battery-storage-west-lake-hills",
+        "name": "Whole Home Battery Storage in West Lake Hills",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Explore whole-home battery storage in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details...",
+        "serviceType": "whole-home battery storage in west lake hills"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long can a whole-home battery system power my West Lake Hills house?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Runtime depends on capacity and consumption. A single 13–16 kWh module typically covers essential loads for 8–12 hours, while a 26–40+ kWh bank paired with solar can run a full home, including HVAC, for one to three days or indefinitely with daytime solar recharge.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need solar panels to install battery storage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Batteries can charge from the grid, but pairing storage with solar qualifies for the federal tax credit and provides indefinite recharge during extended outages, which is why most of our West Lake Hills clients choose solar-plus-storage.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Once permits and utility interconnection are approved, physical installation typically takes one to three days. The full permitting process usually runs three to eight weeks depending on jurisdiction and utility review timelines.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can the battery run my air conditioning during an outage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes, when the system is sized for it. We perform a load calculation that accounts for HVAC compressor surge requirements and design capacity and transfer switching accordingly, so whole-home backup including air conditioning is achievable.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Explore whole-home battery storage in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details..."
+      }
+    ],
+    "metaTitle": "Whole-home battery storage in west lake hills | Sols...",
+    "keywordDensity": 1.57,
+    "primaryKeyword": "whole-home battery storage in west lake hills",
+    "metaDescription": "Explore whole-home battery storage in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T20:48:21.624Z"
+}

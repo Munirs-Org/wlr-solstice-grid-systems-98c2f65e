@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 16,
+  "assets": [
+    {
+      "slot": "about__features-2__card-image",
+      "targetFile": "/assets/images/about__features-2__card-image.jpg",
+      "sourceFile": "website-images/about__features-2__card-image.jpg",
+      "sha256": "990ce862bff46e016b2df5dca37e81e79ebc8a706a10aa56a100095286f975d0"
+    },
+    {
+      "slot": "about__hero__background-2",
+      "targetFile": "/assets/images/about__hero__background-2.jpg",
+      "sourceFile": "website-images/about__hero__background-2.jpg",
+      "sha256": "625675ac99c5a60d175a9a49c44321769054884b98c9be2f173c2ee4ab895b79"
+    },
+    {
+      "slot": "about__hero__background-3",
+      "targetFile": "/assets/images/about__hero__background-3.jpg",
+      "sourceFile": "website-images/about__hero__background-3.jpg",
+      "sha256": "1eccf3a9a33eb738b557503480bac0417b08f71983c5e49bf9375a85f937812e"
+    },
+    {
+      "slot": "about__hero__background",
+      "targetFile": "/assets/images/about__hero__background.jpg",
+      "sourceFile": "website-images/about__hero__background.jpg",
+      "sha256": "bc9034013bbc22001006334b5da2aded01b6f13e7efa2c7d5c2e018a3dce9ebd"
+    },
+    {
+      "slot": "commercial__hero__background",
+      "targetFile": "/assets/images/commercial__hero__background.jpg",
+      "sourceFile": "website-images/commercial__hero__background.jpg",
+      "sha256": "bbcb0518d5ccfbee0e6050c0fca3ad25189cf1c774a2949e698fe1bd8ffca4bb"
+    },
+    {
+      "slot": "contact__hero__background",
+      "targetFile": "/assets/images/contact__hero__background.jpg",
+      "sourceFile": "website-images/contact__hero__background.jpg",
+      "sha256": "2413bb25b11a36a7a26930dda4f6743b54b18e8eff8f9dce9d94418704191d37"
+    },
+    {
+      "slot": "home__features__card-image-2",
+      "targetFile": "/assets/images/home__features__card-image-2.jpg",
+      "sourceFile": "website-images/home__features__card-image-2.jpg",
+      "sha256": "10e543ca51cfe1169c797fc5a0309d6e30c1a9fd24937cde4142c04cbe5e369c"
+    },
+    {
+      "slot": "home__features__card-image-3",
+      "targetFile": "/assets/images/home__features__card-image-3.jpg",
+      "sourceFile": "website-images/home__features__card-image-3.jpg",
+      "sha256": "ab9c4c584a5d0c1975943e0c73c44c2a06ea225387683650c7186b028e2f71e3"
+    },
+    {
+      "slot": "home__features__card-image",
+      "targetFile": "/assets/images/home__features__card-image.jpg",
+      "sourceFile": "website-images/home__features__card-image.jpg",
+      "sha256": "6c5e5fd307fa317bd7dbb0ee62cffabab5d93287ad503617b9124af763da8b15"
+    },
+    {
+      "slot": "home__hero__background",
+      "targetFile": "/assets/images/home__hero__background.jpg",
+      "sourceFile": "website-images/home__hero__background.jpg",
+      "sha256": "8952816f3b187c46b88a3b9fe9b4575dbcd584367bdd610799264facab887800"
+    },
+    {
+      "slot": "home__product-grid__card-image-2",
+      "targetFile": "/assets/images/home__product-grid__card-image-2.jpg",
+      "sourceFile": "website-images/home__product-grid__card-image-2.jpg",
+      "sha256": "fbc463b39ea5fe9db87afd008c293fed66e4f87d59a257c8215a3e0afdab391a"
+    },
+    {
+      "slot": "home__product-grid__card-image-3",
+      "targetFile": "/assets/images/home__product-grid__card-image-3.jpg",
+      "sourceFile": "website-images/home__product-grid__card-image-3.jpg",
+      "sha256": "d0876749476af480b39a706f964a251ac5246946251eb56d6ca144b9ce9d89cd"
+    },
+    {
+      "slot": "home__product-grid__card-image",
+      "targetFile": "/assets/images/home__product-grid__card-image.jpg",
+      "sourceFile": "website-images/home__product-grid__card-image.jpg",
+      "sha256": "70ec654c549ee3ad9f6b1aa51f38f5ed266985903788f622cb96a855b3c50003"
+    },
+    {
+      "slot": "residential__features__card-image-2",
+      "targetFile": "/assets/images/residential__features__card-image-2.jpg",
+      "sourceFile": "website-images/residential__features__card-image-2.jpg",
+      "sha256": "6185f6f742dc5aedf4c2d1d0c0c58862e862149f21cdad32facc7d4543b8597b"
+    },
+    {
+      "slot": "residential__features__card-image-3",
+      "targetFile": "/assets/images/residential__features__card-image-3.jpg",
+      "sourceFile": "website-images/residential__features__card-image-3.jpg",
+      "sha256": "85b2dee2bd60bc1b0f0cf9e46492e4d7e67177eaa43c094dd25fb8b8cf37e56e"
+    },
+    {
+      "slot": "residential__hero__background",
+      "targetFile": "/assets/images/residential__hero__background.jpg",
+      "sourceFile": "website-images/residential__hero__background.jpg",
+      "sha256": "ba5d01dd860223f2ff039a71ec4fbb71faa2ff38f2668696577388d3ca716d5d"
+    }
+  ]
+}
