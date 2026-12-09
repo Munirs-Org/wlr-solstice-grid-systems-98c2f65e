@@ -1,0 +1,308 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T19:54:47.069Z",
+  "posts": [
+    {
+      "id": "f64e5f3a-9c81-40ba-abde-faa69f77f506",
+      "title": "Architectural Solar Arrays in Austin",
+      "slug": "architectural-solar-arrays-austin",
+      "url": "/local-services/architectural-solar-arrays-austin",
+      "categorySlug": "architectural-solar-arrays",
+      "categoryName": "Architectural Solar Arrays",
+      "tags": [
+        "austin",
+        "architectural-solar-arrays"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in Austin that elevate curb appeal while cutting energy costs.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:50:45.592Z"
+    },
+    {
+      "id": "2653e717-6557-4354-a70a-6c47d2ec5d5b",
+      "title": "Architectural Solar Arrays in West Lake Hills",
+      "slug": "architectural-solar-arrays-west-lake-hills",
+      "url": "/local-services/architectural-solar-arrays-west-lake-hills",
+      "categorySlug": "architectural-solar-arrays",
+      "categoryName": "Architectural Solar Arrays",
+      "tags": [
+        "west-lake-hills",
+        "architectural-solar-arrays"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in West Lake Hills that complement high-end rooflines while delivering serious energy.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:50:55.408Z"
+    },
+    {
+      "id": "aae064c1-381e-412b-a0c7-49cc89a9e08a",
+      "title": "Architectural Solar Arrays in Round Rock",
+      "slug": "architectural-solar-arrays-round-rock",
+      "url": "/local-services/architectural-solar-arrays-round-rock",
+      "categorySlug": "architectural-solar-arrays",
+      "categoryName": "Architectural Solar Arrays",
+      "tags": [
+        "round-rock",
+        "architectural-solar-arrays"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in Round Rock that elevate your roofline while cutting energy costs.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:50:44.280Z"
+    },
+    {
+      "id": "20306297-2dea-4369-a34f-83f6a92bb20c",
+      "title": "Architectural Solar Arrays in Cedar Park",
+      "slug": "architectural-solar-arrays-cedar-park",
+      "url": "/local-services/architectural-solar-arrays-cedar-park",
+      "categorySlug": "architectural-solar-arrays",
+      "categoryName": "Architectural Solar Arrays",
+      "tags": [
+        "cedar-park",
+        "architectural-solar-arrays"
+      ],
+      "excerpt": "Custom solar roof arrays engineered for Cedar Park homes and businesses. Seamless design, lithium storage, and lasting energy independence.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:51:22.795Z"
+    },
+    {
+      "id": "41580321-68f6-4998-bcdb-33fd6be0fb5e",
+      "title": "Whole Home Battery Storage in Austin",
+      "slug": "whole-home-battery-storage-austin",
+      "url": "/local-services/whole-home-battery-storage-austin",
+      "categorySlug": "whole-home-battery-storage",
+      "categoryName": "Whole Home Battery Storage",
+      "tags": [
+        "austin",
+        "whole-home-battery-storage"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs whole-home battery storage in Austin that keeps your property powered through outages, peak-rate windows, and grid.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:51:19.250Z"
+    },
+    {
+      "id": "9b245c82-ada5-4355-8529-a6734030a636",
+      "title": "Whole Home Battery Storage in West Lake Hills",
+      "slug": "whole-home-battery-storage-west-lake-hills",
+      "url": "/local-services/whole-home-battery-storage-west-lake-hills",
+      "categorySlug": "whole-home-battery-storage",
+      "categoryName": "Whole Home Battery Storage",
+      "tags": [
+        "west-lake-hills",
+        "whole-home-battery-storage"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs whole-home battery storage engineered for West Lake Hills properties.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:51:26.984Z"
+    },
+    {
+      "id": "69e1a847-b543-41b9-b492-398c90e68096",
+      "title": "Whole Home Battery Storage in Round Rock",
+      "slug": "whole-home-battery-storage-round-rock",
+      "url": "/local-services/whole-home-battery-storage-round-rock",
+      "categorySlug": "whole-home-battery-storage",
+      "categoryName": "Whole Home Battery Storage",
+      "tags": [
+        "round-rock",
+        "whole-home-battery-storage"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs whole-home battery storage in Round Rock that keeps your property powered through outages and peak-rate hours.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:51:39.519Z"
+    },
+    {
+      "id": "d79125e8-a83f-44c6-852d-ee39bdef865e",
+      "title": "Whole Home Battery Storage in Cedar Park",
+      "slug": "whole-home-battery-storage-cedar-park",
+      "url": "/local-services/whole-home-battery-storage-cedar-park",
+      "categorySlug": "whole-home-battery-storage",
+      "categoryName": "Whole Home Battery Storage",
+      "tags": [
+        "cedar-park",
+        "whole-home-battery-storage"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs lithium battery storage that keeps Cedar Park homes powered through outages and peak-rate hours.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:51:31.881Z"
+    },
+    {
+      "id": "0f3a91a4-b5d0-4c9f-9f28-9c1f4e8ae7c3",
+      "title": "Commercial Microgrids in Austin",
+      "slug": "commercial-microgrids-austin",
+      "url": "/local-services/commercial-microgrids-austin",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [
+        "austin",
+        "commercial-microgrids"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs commercial microgrids in Austin that keep businesses powered through outages and peak-rate hours.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:51:38.926Z"
+    },
+    {
+      "id": "017a50e5-d66d-4b35-8a9a-96d986a23b7b",
+      "title": "Commercial Microgrids in West Lake Hills",
+      "slug": "commercial-microgrids-west-lake-hills",
+      "url": "/local-services/commercial-microgrids-west-lake-hills",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [
+        "west-lake-hills",
+        "commercial-microgrids"
+      ],
+      "excerpt": "Solstice Grid Systems engineers commercial microgrids that keep West Lake Hills businesses powered through outages and peak-rate hours.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:51:41.975Z"
+    },
+    {
+      "id": "0717a425-a713-414c-ae63-f083780ec3e3",
+      "title": "Commercial Microgrids in Round Rock",
+      "slug": "commercial-microgrids-round-rock",
+      "url": "/local-services/commercial-microgrids-round-rock",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [
+        "round-rock",
+        "commercial-microgrids"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs commercial microgrids in Round Rock that pair solar arrays with lithium battery storage.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:51:58.693Z"
+    },
+    {
+      "id": "99c10448-24fb-459a-8169-f3e0332c6da5",
+      "title": "Commercial Microgrids in Cedar Park",
+      "slug": "commercial-microgrids-cedar-park",
+      "url": "/local-services/commercial-microgrids-cedar-park",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [
+        "cedar-park",
+        "commercial-microgrids"
+      ],
+      "excerpt": "Solstice Grid Systems engineers commercial microgrids in Cedar Park that pair architectural solar arrays with lithium battery storage for uninterrupted.",
+      "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:52:11.404Z"
+    },
+    {
+      "id": "ee048c5d-5cb3-4e34-a547-cf8b5d3fc80e",
+      "title": "EV Charger Integration in Austin",
+      "slug": "ev-charger-integration-austin",
+      "url": "/local-services/ev-charger-integration-austin",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [
+        "austin",
+        "ev-charger-integration"
+      ],
+      "excerpt": "Solstice Grid Systems designs EV charger integration that pairs seamlessly with your solar array and battery storage.",
+      "featuredImageUrl": "/assets/images/home__features__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:51:57.338Z"
+    },
+    {
+      "id": "c0f7955b-4352-43f9-9462-479ef5b788db",
+      "title": "EV Charger Integration in West Lake Hills",
+      "slug": "ev-charger-integration-west-lake-hills",
+      "url": "/local-services/ev-charger-integration-west-lake-hills",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [
+        "west-lake-hills",
+        "ev-charger-integration"
+      ],
+      "excerpt": "Solstice Grid Systems designs EV charger integration that pairs seamlessly with solar arrays and whole-home battery storage.",
+      "featuredImageUrl": "/assets/images/home__features__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:52:08.546Z"
+    },
+    {
+      "id": "753af764-c79c-4235-acca-fa9931bdf4ee",
+      "title": "EV Charger Integration in Round Rock",
+      "slug": "ev-charger-integration-round-rock",
+      "url": "/local-services/ev-charger-integration-round-rock",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [
+        "round-rock",
+        "ev-charger-integration"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs EV charger integration in Round Rock that pairs seamlessly with solar and battery storage.",
+      "featuredImageUrl": "/assets/images/home__features__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:52:01.158Z"
+    },
+    {
+      "id": "dce286ed-c5bb-42ad-8b18-da4371f452c2",
+      "title": "EV Charger Integration in Cedar Park",
+      "slug": "ev-charger-integration-cedar-park",
+      "url": "/local-services/ev-charger-integration-cedar-park",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [
+        "cedar-park",
+        "ev-charger-integration"
+      ],
+      "excerpt": "Solstice Grid Systems designs and installs EV charger integration in Cedar Park that pairs seamlessly with solar and whole-home battery storage.",
+      "featuredImageUrl": "/assets/images/home__features__card-image-3.jpg",
+      "updatedAt": "2026-12-09T19:52:32.095Z"
+    },
+    {
+      "id": "6152a3d8-b3a1-46db-bc37-4d5f6b8e7bff",
+      "title": "Solar Maintenance & Monitoring in Austin",
+      "slug": "solar-maintenance-and-monitoring-austin",
+      "url": "/local-services/solar-maintenance-and-monitoring-austin",
+      "categorySlug": "solar-maintenance-monitoring",
+      "categoryName": "Solar Maintenance & Monitoring",
+      "tags": [
+        "austin",
+        "solar-maintenance-monitoring"
+      ],
+      "excerpt": "Keep your architectural solar array and battery storage performing at peak output year-round.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:52:42.473Z"
+    },
+    {
+      "id": "42ac6175-0fff-41c6-87a2-b3d3f94366c0",
+      "title": "Solar Maintenance in West Lake Hills",
+      "slug": "solar-maintenance-and-monitoring-west-lake-hills",
+      "url": "/local-services/solar-maintenance-and-monitoring-west-lake-hills",
+      "categorySlug": "solar-maintenance-monitoring",
+      "categoryName": "Solar Maintenance & Monitoring",
+      "tags": [
+        "west-lake-hills",
+        "solar-maintenance-monitoring"
+      ],
+      "excerpt": "Solstice Grid Systems keeps architectural solar arrays and home battery systems performing at peak output across West Lake Hills.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:52:22.831Z"
+    },
+    {
+      "id": "b13e7ee0-a35a-434a-a705-24c791572d9c",
+      "title": "Solar Maintenance & Monitoring in Round Rock",
+      "slug": "solar-maintenance-and-monitoring-round-rock",
+      "url": "/local-services/solar-maintenance-and-monitoring-round-rock",
+      "categorySlug": "solar-maintenance-monitoring",
+      "categoryName": "Solar Maintenance & Monitoring",
+      "tags": [
+        "round-rock",
+        "solar-maintenance-monitoring"
+      ],
+      "excerpt": "Solstice Grid Systems keeps Round Rock solar arrays and battery storage performing at peak output year-round.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:52:34.296Z"
+    },
+    {
+      "id": "01c6336e-5673-401b-bffd-3a6e57ebbe99",
+      "title": "Solar Maintenance & Monitoring in Cedar Park",
+      "slug": "solar-maintenance-and-monitoring-cedar-park",
+      "url": "/local-services/solar-maintenance-and-monitoring-cedar-park",
+      "categorySlug": "solar-maintenance-monitoring",
+      "categoryName": "Solar Maintenance & Monitoring",
+      "tags": [
+        "cedar-park",
+        "solar-maintenance-monitoring"
+      ],
+      "excerpt": "Keep your solar array and battery storage performing at peak output year-round.",
+      "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+      "updatedAt": "2026-12-09T19:53:04.939Z"
+    }
+  ]
+}

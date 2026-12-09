@@ -1,0 +1,299 @@
+{
+  "id": "0f3a91a4-b5d0-4c9f-9f28-9c1f4e8ae7c3",
+  "title": "Commercial Microgrids in Austin",
+  "slug": "commercial-microgrids-austin",
+  "primaryKeyword": "commercial microgrids in austin",
+  "categoryId": "3f0948aa-0237-4039-94fd-6834328cd336",
+  "categoryName": "Commercial Microgrids",
+  "categorySlug": "commercial-microgrids",
+  "tags": [
+    "austin",
+    "commercial-microgrids"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in Austin",
+      "buttonLink": "/contact?service=Commercial%20Microgrids%20in%20Austin",
+      "buttonText": "Book a Site Assessment",
+      "description": "Schedule a no-obligation site assessment with Solstice Grid Systems and get a load-study-based microgrid design for your Austin commercial property, including projected savings and resilience performance."
+    },
+    "faqs": [
+      {
+        "answer": "A commercial microgrid combines solar generation, battery storage, and intelligent controls so your facility can operate independently from the ERCOT grid. Unlike plain solar, a microgrid can island during outages, shave demand charges automatically, and manage EV charging as part of one coordinated system.",
+        "question": "What is a commercial microgrid and how does it differ from ordinary solar?"
+      },
+      {
+        "answer": "Runtime depends on your battery capacity and critical load profile. During our site assessment we size storage specifically for the outage duration you need, whether that is a few hours of essential loads or multi-day continuity for refrigeration, data, or production systems.",
+        "question": "How long can an Austin commercial microgrid keep my business running during an outage?"
+      },
+      {
+        "answer": "Yes. Our team manages the full permitting process with the City of Austin and the interconnection application with Austin Energy, so your project moves from design to commissioning without administrative delays on your side.",
+        "question": "Does Solstice handle Austin Energy interconnection and city permitting?"
+      },
+      {
+        "answer": "Absolutely. We integrate workplace and fleet EV charging as a managed microgrid asset, with load balancing that prioritizes critical loads and battery reserves while still delivering reliable charging capacity for your vehicles.",
+        "question": "Can EV charging be included in a commercial microgrid?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Commercial%20Microgrids%20in%20Austin",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Commercial Microgrids in Austin",
+      "subheadline": "Solstice Grid Systems designs and installs commercial microgrids in Austin that keep businesses powered through outages and peak-rate hours. Solar-plus-storage architecture engineered for Central Texas conditions."
+    },
+    "slots": {
+      "internal_link_home": "Learn more about Solstice Grid Systems on our homepage at /",
+      "internal_link_contact": "Reach our team directly through /contact",
+      "internal_link_service_area": "Explore our full Austin coverage at /service-areas/austin-tx",
+      "internal_link_west_lake_hills": "See our related service page for commercial microgrids in West Lake Hills at /local-services/commercial-microgrids-west-lake-hills"
+    },
+    "excerpt": "Solstice Grid Systems designs and installs commercial microgrids in Austin that keep businesses powered through outages and peak-rate hours. Solar-plus-storage ",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment & Load Study",
+          "stepNumber": 1,
+          "description": "We visit your Austin facility, analyze 12 months of interval utility data, and map critical loads to establish resilience and savings targets."
+        },
+        {
+          "title": "Engineering & Permitting",
+          "stepNumber": 2,
+          "description": "Our engineers design the solar, storage, and controls architecture, then manage City of Austin permitting and Austin Energy interconnection on your behalf."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "In-house crews install the array, batteries, and switchgear, then commission and program the microgrid controller for automated islanding and dispatch."
+        }
+      ],
+      "headline": "How We Deliver Your Commercial Microgrid"
+    },
+    "features": [
+      {
+        "title": "Architectural Solar Integration",
+        "description": "Custom solar arrays designed to complement your building's architecture while maximizing production under Austin's high solar irradiance."
+      },
+      {
+        "title": "Whole-Facility Battery Storage",
+        "description": "Commercial-grade lithium battery systems sized to your critical loads, delivering peak shaving and seamless backup during outages."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Workplace and fleet EV charging built directly into the microgrid, load-balanced so charging never compromises resilience or demand targets."
+      }
+    ],
+    "overview": [
+      "Commercial microgrids in Austin give business owners a way to pair on-site solar generation with lithium battery storage, creating a power system that operates independently when the ERCOT grid falters. Solstice Grid Systems engineers each microgrid around your facility's load profile, roof geometry, and resilience priorities, so critical operations stay online during outages while daytime solar production offsets expensive peak-demand charges.",
+      "Our methodology begins with a detailed site assessment and interval-data analysis, followed by a custom architectural design that integrates solar arrays, battery cabinets, and EV charging infrastructure into a single controllable system. Austin clients typically see meaningful reductions in demand charges, protection against grid instability, and a clear path toward sustainability targets, all backed by dedicated local service and verified installation standards."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Annual hours of strong Austin solar production",
+            "value": "4,000+"
+          },
+          {
+            "label": "Critical-load protection during grid events",
+            "value": "24/7"
+          }
+        ],
+        "bullets": [
+          "ERCOT scarcity pricing and summer demand peaks drive volatile commercial rates",
+          "Demand charges can account for a major share of monthly utility spend",
+          "Outage exposure threatens refrigerated inventory, data systems, and uptime commitments",
+          "Microgrids convert grid dependency into a controllable, cost-predictable asset"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Austin Businesses Need Commercial Microgrids",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Austin sits in one of the most grid-stressed regions of the country. ERCOT demand records fall every summer, and commercial facilities bear the brunt of scarcity pricing, rolling blackout risk, and demand charges that can dominate a monthly utility bill. For businesses with refrigeration, data infrastructure, medical equipment, or continuous operations, even a short outage translates directly into lost revenue and spoiled inventory.",
+          "A commercial microgrid solves this by treating your facility as its own controllable energy island. Solar generation handles daytime loads, battery storage carries you through evenings and outages, and intelligent controls decide in milliseconds whether to draw from the grid, store energy, or island completely. The result is predictable energy costs and operational continuity regardless of what the larger grid does."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Solar array",
+              "Primary daytime generation",
+              "Roof or canopy mounted, architectural integration"
+            ],
+            [
+              "Battery storage",
+              "Peak shaving and outage backup",
+              "Lithium cabinets sized to critical load"
+            ],
+            [
+              "Microgrid controller",
+              "Islanding and dispatch logic",
+              "Automated grid separation and load management"
+            ],
+            [
+              "EV integration",
+              "Managed fleet or workplace charging",
+              "Load-balanced charging within microgrid limits"
+            ]
+          ],
+          "headers": [
+            "Component",
+            "Function",
+            "Typical Scope"
+          ]
+        },
+        "bullets": [
+          "Interval-data load study and critical-load mapping before any design work",
+          "Architectural solar arrays engineered for your roof's aesthetics and structure",
+          "Lithium battery storage sized for outage duration and peak-shaving targets",
+          "EV charging integrated as a controllable microgrid asset, not a separate load"
+        ],
+        "eyebrow": "System Design",
+        "heading": "Microgrid Architecture and Scope of Execution",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice commercial microgrid starts with a load study. We analyze 12 months of interval utility data, map your critical versus deferrable loads, and model solar production against Austin's irradiance profile. From there, our engineers size the battery bank, select inverter topology, and design the switching architecture that allows seamless transition between grid-tied and islanded operation.",
+          "Installation is handled entirely by our in-house crews, from structural roof assessments and architectural solar array integration to battery cabinet placement, switchgear, and EV microgrid charging infrastructure. We manage permitting with the City of Austin and interconnection with Austin Energy, then commission the system with full controls programming so your microgrid performs to spec from day one."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical demand charge reduction potential",
+            "value": "Up to 40%"
+          },
+          {
+            "label": "Solar array service life",
+            "value": "25+ yrs"
+          },
+          {
+            "label": "Transition time to islanded operation",
+            "value": "Seconds"
+          }
+        ],
+        "bullets": [
+          "Demand charge reduction through automated battery peak shaving",
+          "Outage continuity for critical loads during grid events",
+          "Documented sustainability metrics for ESG reporting",
+          "Austin Energy interconnection and available incentive guidance handled in-house"
+        ],
+        "eyebrow": "Measurable Results",
+        "heading": "Quantified Outcomes for Austin Commercial Clients",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "The financial case for commercial microgrids in Austin rests on three measurable levers: demand charge reduction, energy arbitrage against time-of-use rates, and avoided outage losses. Most Solstice commercial clients see solar-plus-storage offset a substantial portion of daytime consumption, with battery dispatch targeting the highest-cost demand intervals each billing cycle.",
+          "Beyond the bill, resilience delivers value that is harder to see until the grid fails. Facilities with microgrid protection maintain operations through ERCOT emergencies while competitors shut down. Austin businesses also gain documented progress toward ESG and sustainability commitments, a growing factor in commercial leasing, procurement, and brand positioning."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Verify in-house engineering for islanding and dispatch controls",
+          "Confirm experience with Austin Energy interconnection and local permitting",
+          "Request load-study-based sizing, not rule-of-thumb estimates",
+          "Choose a partner offering long-term monitoring and local service response"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Choosing the Right Microgrid Partner in Austin",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all solar installers can deliver a true commercial microgrid. Ask whether a provider performs interval-data analysis, designs islanding capability, and programs dispatch controls in-house, or simply bolts batteries onto a solar array. A genuine microgrid requires engineering across generation, storage, switching, and software, plus fluency in Austin Energy interconnection requirements and City of Austin permitting.",
+          "Solstice Grid Systems brings all of that under one roof, with dedicated client care from first assessment through lifetime system monitoring. Whether your facility is in downtown Austin, along the corridor toward West Lake Hills, or in a surrounding commercial district, our local teams design, install, and support systems built for Central Texas conditions and verified against our internal quality standards."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Austin, TX",
+        "href": "/service-areas/austin-tx",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Austin, TX",
+      "href": "/service-areas/austin-tx"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+  "seoMetadata": {
+    "h1": "Commercial Microgrids in Austin",
+    "firstH2": "Explore Commercial Microgrids In Austin",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/commercial-microgrids-austin",
+        "name": "Commercial Microgrids in Austin",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover commercial microgrids in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "commercial microgrids in austin"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is a commercial microgrid and how does it differ from ordinary solar?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A commercial microgrid combines solar generation, battery storage, and intelligent controls so your facility can operate independently from the ERCOT grid. Unlike plain solar, a microgrid can island during outages, shave demand charges automatically, and manage EV charging as part of one coordinated system.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long can an Austin commercial microgrid keep my business running during an outage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Runtime depends on your battery capacity and critical load profile. During our site assessment we size storage specifically for the outage duration you need, whether that is a few hours of essential loads or multi-day continuity for refrigeration, data, or production systems.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Does Solstice handle Austin Energy interconnection and city permitting?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our team manages the full permitting process with the City of Austin and the interconnection application with Austin Energy, so your project moves from design to commissioning without administrative delays on your side.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can EV charging be included in a commercial microgrid?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We integrate workplace and fleet EV charging as a managed microgrid asset, with load balancing that prioritizes critical loads and battery reserves while still delivering reliable charging capacity for your vehicles.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover commercial microgrids in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Solstice | Commercial Microgrids In Austin (Guide) |...",
+    "keywordDensity": 1.5,
+    "primaryKeyword": "commercial microgrids in austin",
+    "metaDescription": "Discover commercial microgrids in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:51:38.926Z"
+}

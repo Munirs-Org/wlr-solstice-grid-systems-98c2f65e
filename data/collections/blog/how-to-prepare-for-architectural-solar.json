@@ -1,0 +1,342 @@
+{
+  "id": "f71720e1-9869-4cad-adf8-70f6c02561a5",
+  "title": "How to Prepare for Architectural Solar?",
+  "slug": "how-to-prepare-for-architectural-solar",
+  "primaryKeyword": "how to prepare for architectural solar",
+  "categoryId": "0fe252a2-c439-41fa-8ddf-05ee53532bcd",
+  "categoryName": "Architectural Solar",
+  "categorySlug": "architectural-solar",
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Need Architectural Solar & Home Battery Storage Installation Help?",
+      "buttonLink": "/contact",
+      "buttonText": "Request a Quote",
+      "description": "Solstice Grid Systems provides transparent scope reviews, scheduling, and reliable execution for every client engagement.",
+      "openQuoteMode": "quote"
+    },
+    "faqs": [
+      {
+        "answer": "Most residential projects spend two to four weeks in preparation, covering the site assessment, structural review, energy modeling, and design renderings. Permitting and utility interconnection add additional time, often two to six weeks depending on your jurisdiction.",
+        "question": "How long does preparation for architectural solar usually take?"
+      },
+      {
+        "answer": "Not always, but roofs with less than 10 years of remaining service life should be replaced or repaired first. Removing and reinstalling an array later costs far more than completing roofing work before the initial installation.",
+        "question": "Do I need to replace my roof before installing architectural solar?"
+      },
+      {
+        "answer": "Yes. Planning conduit routes, panel capacity, and battery placement during the solar design phase makes a future storage addition straightforward and far less expensive than a full retrofit.",
+        "question": "Can I prepare for battery storage even if I install it later?"
+      },
+      {
+        "answer": "Bring twelve months of utility bills, roof age information, photos of your electrical panel, and any HOA guidelines. These allow the design team to produce an accurate system proposal on the first pass.",
+        "question": "What documents should I have ready for the first consultation?"
+      }
+    ],
+    "engine": "scai-native-v1",
+    "closing": {
+      "heading": "Ready to Start Your Architectural Solar Project?",
+      "paragraph": "Preparation is what separates a solar array that merely works from one that performs, looks intentional, and holds its value for decades. By assembling your consumption data, evaluating roof and electrical readiness, deciding on storage early, and starting permits without delay, you give your design team everything needed to deliver a precise, high-performing architectural solar system. Solstice Grid Systems guides property owners through every preparation step, from the first site assessment to permission to operate, with custom arrays and battery integration built for modern homes and commercial buildings. Reach out through our contact page to schedule your assessment and move your project from planning to production."
+    },
+    "excerpt": "Preparing for architectural solar means assessing your roof, energy use, budget, and design goals before installation begins.",
+    "overview": [
+      "Architectural solar differs from standard panel installations because the array becomes part of the building's design rather than an afterthought bolted to shingles. Preparing properly means evaluating roof structure, energy consumption patterns, aesthetic priorities, and electrical infrastructure before any equipment is ordered.",
+      "This guide walks through the practical steps homeowners and commercial property owners should take before committing to a custom solar roof array, from energy audits to design consultations to permitting timelines. Following these steps reduces surprises, protects your investment, and shortens the path from contract to energized system."
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "bullets": [
+          "Gather 12 months of utility bills for accurate load calculation",
+          "Document planned future loads such as EV charging or HVAC upgrades",
+          "Note shading sources and roof obstructions before the site visit"
+        ],
+        "callout": "Preparation is a data exercise first. The more accurate your consumption and site information, the more precise your architectural solar design will be.",
+        "heading": "Explore How To Prepare For Architectural Solar?",
+        "paragraphs": [
+          "Preparation for architectural solar starts with understanding what makes these systems different. Unlike rack-mounted panels added to an existing roofline, architectural arrays are designed alongside the building's geometry, materials, and visual character. That means the preparation phase is less about shopping for hardware and more about gathering the information a design team needs: roof dimensions, structural drawings, shading analysis, and a clear statement of your energy goals.",
+          "Begin by collecting twelve months of utility bills so your installer can calculate actual consumption rather than relying on estimates. Walk your property and note obstructions such as mature trees, neighboring structures, or chimney placements that cast shadows across roof planes. If you are planning other upgrades, such as an EV charger or a heat pump conversion, document those intentions now, because future load growth should shape system sizing from day one. Our team maintains additional preparation resources on the /blog page for readers who want deeper background before scheduling a site assessment."
+        ]
+      },
+      {
+        "id": "section-2",
+        "bullets": [
+          "Confirm remaining roof service life exceeds 10 years",
+          "Commission a structural review of rafter and sheathing capacity",
+          "Verify electrical panel amperage and available interconnection space"
+        ],
+        "callout": "Roof condition and panel capacity are the two most common sources of mid-project change orders. Resolve both before design work begins.",
+        "heading": "What Should You Evaluate Before Design Begins?",
+        "paragraphs": [
+          "The roof itself is the first technical gate. Architectural solar performs best on roofs with 10 to 20 years of remaining service life, so if your roofing material is nearing replacement, complete that work before the array is installed. Structural capacity matters just as much: an engineer should confirm that rafters and sheathing can carry the added weight of modules, mounting systems, and, in some designs, integrated ballast. Orientation and pitch influence production, with south-facing planes typically delivering the strongest annual yield in northern hemisphere installations.",
+          "Electrical infrastructure deserves equal scrutiny. Older panels may lack the capacity or available breaker space required for a solar interconnection, and homes with 100-amp service often need a panel upgrade to support whole-home battery integration. Reviewing these items during preparation, rather than after equipment arrives, prevents change orders. Property owners weighing larger energy resilience projects can read our analysis at /blog/5-signs-you-need-commercial-microgrids to understand when storage and microgrid architecture make sense alongside solar."
+        ]
+      },
+      {
+        "id": "section-3",
+        "bullets": [
+          "Compare at least three module manufacturers on efficiency and warranty",
+          "Request street-level renderings of proposed array layouts",
+          "Match module size to roof geometry around dormers and skylights"
+        ],
+        "callout": "Request production modeling specific to your roof, not manufacturer brochures. Real shading and orientation data change the numbers significantly.",
+        "heading": "How Do You Choose Panels That Fit Your Architecture?",
+        "paragraphs": [
+          "Because architectural solar is visible by design, module selection is an aesthetic decision as much as an engineering one. Black-on-black monocrystalline modules remain the most popular choice for modern residential rooflines, while building-integrated options such as solar shingles or in-roof mounting flush the array into the plane of the roof. Consider module dimensions relative to your roof geometry: larger modules cover area faster with fewer seams, but smaller modules allow cleaner layouts around dormers, skylights, and hips.",
+          "Efficiency ratings, temperature coefficients, and warranty terms should be compared across at least three manufacturers before committing. Premium modules in the 21 to 23 percent efficiency range produce more energy per square foot, which matters on constrained roof planes. Ask prospective installers for production modeling that shows estimated annual kilowatt-hours under your specific shading and orientation conditions, not generic marketing figures. A design-build firm that presents side-by-side layout renderings gives you the clearest picture of how each option will look from the street."
+        ]
+      },
+      {
+        "id": "section-4",
+        "bullets": [
+          "Define backup priorities: essential circuits, whole home, or bill optimization",
+          "Size storage against actual evening consumption from utility data",
+          "Reserve code-compliant, weather-protected space for battery equipment"
+        ],
+        "callout": "Deciding on storage during preparation, even if you install it later, saves significant retrofit labor and electrical rework.",
+        "heading": "Why Add Battery Storage During Preparation?",
+        "paragraphs": [
+          "Whole-home lithium battery storage is easiest and most economical to plan alongside the solar array rather than retrofitting later. During preparation, decide whether your priority is backup power for essential circuits, whole-home resilience, or time-of-use bill optimization, because those goals determine battery capacity and wiring architecture. A typical residential installation pairs a 10 to 16 kWh battery with the array, while properties with EV charging or higher loads may justify 20 kWh or more.",
+          "Storage also changes how the system interacts with the grid. With a battery, excess daytime production charges the battery first, then exports surplus power, and during outages the home can island from the utility entirely. Planning conduit runs, transfer switch locations, and battery placement during the preparation phase keeps equipment in code-compliant, weather-protected locations that also satisfy aesthetic preferences. Property owners who delay storage decisions often face added labor costs when walls are reopened and panels are reconfigured, so treat storage as a preparation-stage decision even if installation happens in phases."
+        ]
+      },
+      {
+        "id": "section-5",
+        "bullets": [
+          "Confirm HOA or architectural review requirements before filing permits",
+          "Ask your installer to submit utility interconnection applications early",
+          "Schedule inspections promptly to trigger permission to operate"
+        ],
+        "callout": "Permits and interconnection approvals run on parallel timelines. Starting both early is the single best way to protect your installation date.",
+        "heading": "Which Permits Come Before Installation Day?",
+        "paragraphs": [
+          "Permitting is the longest lead-time item in most architectural solar projects. Residential installations typically require a building or electrical permit from the local authority, and many jurisdictions now use standardized solar permitting processes that shorten review to days rather than weeks. Your installer should handle plan submission, but preparation on your side means confirming HOA or architectural review requirements early, since some associations require design approval before permits are filed.",
+          "Utility interconnection is the second approval track. The utility reviews your proposed system size, confirms net metering or export arrangements, and issues permission to operate after installation passes inspection. Starting this application early matters because interconnection queues can add weeks to project timelines. When you are ready to move from preparation to action, the team at /contact can coordinate site assessment, design, permitting, and interconnection under a single schedule so nothing stalls between steps."
+        ]
+      }
+    ],
+    "deskLabel": "Architectural Solar",
+    "wordCount": 1166,
+    "articleType": "how-to",
+    "keyTakeaways": [
+      "A professional energy audit and 12 months of utility bills establish the correct system size before design work begins.",
+      "Roof age, structural capacity, and orientation determine whether architectural solar integrates cleanly or requires preparatory work.",
+      "Pairing battery storage with the array during initial preparation avoids costly retrofits later.",
+      "Permitting and utility interconnection applications can take weeks, so starting them early protects your installation schedule."
+    ],
+    "readTimeMinutes": 6,
+    "scaiArticleData": {
+      "h1": "How to Prepare for Architectural Solar?",
+      "cta": {
+        "text": "Solstice Grid Systems provides transparent scope reviews, scheduling, and reliable execution for every client engagement.",
+        "title": "Need Architectural Solar & Home Battery Storage Installation Help?",
+        "buttonHref": "/contact",
+        "buttonText": "Request a Quote",
+        "quoteSubject": "How to Prepare for Architectural Solar?",
+        "openQuoteMode": "quote",
+        "secondaryHref": "/contact",
+        "secondaryText": "Contact Us"
+      },
+      "faqs": [
+        {
+          "answer": "Most residential projects spend two to four weeks in preparation, covering the site assessment, structural review, energy modeling, and design renderings. Permitting and utility interconnection add additional time, often two to six weeks depending on your jurisdiction.",
+          "question": "How long does preparation for architectural solar usually take?"
+        },
+        {
+          "answer": "Not always, but roofs with less than 10 years of remaining service life should be replaced or repaired first. Removing and reinstalling an array later costs far more than completing roofing work before the initial installation.",
+          "question": "Do I need to replace my roof before installing architectural solar?"
+        },
+        {
+          "answer": "Yes. Planning conduit routes, panel capacity, and battery placement during the solar design phase makes a future storage addition straightforward and far less expensive than a full retrofit.",
+          "question": "Can I prepare for battery storage even if I install it later?"
+        },
+        {
+          "answer": "Bring twelve months of utility bills, roof age information, photos of your electrical panel, and any HOA guidelines. These allow the design team to produce an accurate system proposal on the first pass.",
+          "question": "What documents should I have ready for the first consultation?"
+        }
+      ],
+      "closing": {
+        "heading": "Ready to Start Your Architectural Solar Project?",
+        "paragraph": "Preparation is what separates a solar array that merely works from one that performs, looks intentional, and holds its value for decades. By assembling your consumption data, evaluating roof and electrical readiness, deciding on storage early, and starting permits without delay, you give your design team everything needed to deliver a precise, high-performing architectural solar system. Solstice Grid Systems guides property owners through every preparation step, from the first site assessment to permission to operate, with custom arrays and battery integration built for modern homes and commercial buildings. Reach out through our contact page to schedule your assessment and move your project from planning to production."
+      },
+      "proTips": {
+        "items": [
+          "Verify core assumptions with real measurements before scaling.",
+          "Keep each review step focused on a single testable outcome.",
+          "Document exceptions early so follow-up teams stay aligned."
+        ],
+        "heading": "Practical Execution Tips"
+      },
+      "overview": [
+        "Architectural solar differs from standard panel installations because the array becomes part of the building's design rather than an afterthought bolted to shingles. Preparing properly means evaluating roof structure, energy consumption patterns, aesthetic priorities, and electrical infrastructure before any equipment is ordered.",
+        "This guide walks through the practical steps homeowners and commercial property owners should take before committing to a custom solar roof array, from energy audits to design consultations to permitting timelines. Following these steps reduces surprises, protects your investment, and shortens the path from contract to energized system."
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "bullets": [
+            "Gather 12 months of utility bills for accurate load calculation",
+            "Document planned future loads such as EV charging or HVAC upgrades",
+            "Note shading sources and roof obstructions before the site visit"
+          ],
+          "callout": "Preparation is a data exercise first. The more accurate your consumption and site information, the more precise your architectural solar design will be.",
+          "heading": "Explore How To Prepare For Architectural Solar?",
+          "paragraphs": [
+            "Preparation for architectural solar starts with understanding what makes these systems different. Unlike rack-mounted panels added to an existing roofline, architectural arrays are designed alongside the building's geometry, materials, and visual character. That means the preparation phase is less about shopping for hardware and more about gathering the information a design team needs: roof dimensions, structural drawings, shading analysis, and a clear statement of your energy goals.",
+            "Begin by collecting twelve months of utility bills so your installer can calculate actual consumption rather than relying on estimates. Walk your property and note obstructions such as mature trees, neighboring structures, or chimney placements that cast shadows across roof planes. If you are planning other upgrades, such as an EV charger or a heat pump conversion, document those intentions now, because future load growth should shape system sizing from day one. Our team maintains additional preparation resources on the /blog page for readers who want deeper background before scheduling a site assessment."
+          ]
+        },
+        {
+          "id": "section-2",
+          "bullets": [
+            "Confirm remaining roof service life exceeds 10 years",
+            "Commission a structural review of rafter and sheathing capacity",
+            "Verify electrical panel amperage and available interconnection space"
+          ],
+          "callout": "Roof condition and panel capacity are the two most common sources of mid-project change orders. Resolve both before design work begins.",
+          "heading": "What Should You Evaluate Before Design Begins?",
+          "paragraphs": [
+            "The roof itself is the first technical gate. Architectural solar performs best on roofs with 10 to 20 years of remaining service life, so if your roofing material is nearing replacement, complete that work before the array is installed. Structural capacity matters just as much: an engineer should confirm that rafters and sheathing can carry the added weight of modules, mounting systems, and, in some designs, integrated ballast. Orientation and pitch influence production, with south-facing planes typically delivering the strongest annual yield in northern hemisphere installations.",
+            "Electrical infrastructure deserves equal scrutiny. Older panels may lack the capacity or available breaker space required for a solar interconnection, and homes with 100-amp service often need a panel upgrade to support whole-home battery integration. Reviewing these items during preparation, rather than after equipment arrives, prevents change orders. Property owners weighing larger energy resilience projects can read our analysis at /blog/5-signs-you-need-commercial-microgrids to understand when storage and microgrid architecture make sense alongside solar."
+          ]
+        },
+        {
+          "id": "section-3",
+          "bullets": [
+            "Compare at least three module manufacturers on efficiency and warranty",
+            "Request street-level renderings of proposed array layouts",
+            "Match module size to roof geometry around dormers and skylights"
+          ],
+          "callout": "Request production modeling specific to your roof, not manufacturer brochures. Real shading and orientation data change the numbers significantly.",
+          "heading": "How Do You Choose Panels That Fit Your Architecture?",
+          "paragraphs": [
+            "Because architectural solar is visible by design, module selection is an aesthetic decision as much as an engineering one. Black-on-black monocrystalline modules remain the most popular choice for modern residential rooflines, while building-integrated options such as solar shingles or in-roof mounting flush the array into the plane of the roof. Consider module dimensions relative to your roof geometry: larger modules cover area faster with fewer seams, but smaller modules allow cleaner layouts around dormers, skylights, and hips.",
+            "Efficiency ratings, temperature coefficients, and warranty terms should be compared across at least three manufacturers before committing. Premium modules in the 21 to 23 percent efficiency range produce more energy per square foot, which matters on constrained roof planes. Ask prospective installers for production modeling that shows estimated annual kilowatt-hours under your specific shading and orientation conditions, not generic marketing figures. A design-build firm that presents side-by-side layout renderings gives you the clearest picture of how each option will look from the street."
+          ]
+        },
+        {
+          "id": "section-4",
+          "bullets": [
+            "Define backup priorities: essential circuits, whole home, or bill optimization",
+            "Size storage against actual evening consumption from utility data",
+            "Reserve code-compliant, weather-protected space for battery equipment"
+          ],
+          "callout": "Deciding on storage during preparation, even if you install it later, saves significant retrofit labor and electrical rework.",
+          "heading": "Why Add Battery Storage During Preparation?",
+          "paragraphs": [
+            "Whole-home lithium battery storage is easiest and most economical to plan alongside the solar array rather than retrofitting later. During preparation, decide whether your priority is backup power for essential circuits, whole-home resilience, or time-of-use bill optimization, because those goals determine battery capacity and wiring architecture. A typical residential installation pairs a 10 to 16 kWh battery with the array, while properties with EV charging or higher loads may justify 20 kWh or more.",
+            "Storage also changes how the system interacts with the grid. With a battery, excess daytime production charges the battery first, then exports surplus power, and during outages the home can island from the utility entirely. Planning conduit runs, transfer switch locations, and battery placement during the preparation phase keeps equipment in code-compliant, weather-protected locations that also satisfy aesthetic preferences. Property owners who delay storage decisions often face added labor costs when walls are reopened and panels are reconfigured, so treat storage as a preparation-stage decision even if installation happens in phases."
+          ]
+        },
+        {
+          "id": "section-5",
+          "bullets": [
+            "Confirm HOA or architectural review requirements before filing permits",
+            "Ask your installer to submit utility interconnection applications early",
+            "Schedule inspections promptly to trigger permission to operate"
+          ],
+          "callout": "Permits and interconnection approvals run on parallel timelines. Starting both early is the single best way to protect your installation date.",
+          "heading": "Which Permits Come Before Installation Day?",
+          "paragraphs": [
+            "Permitting is the longest lead-time item in most architectural solar projects. Residential installations typically require a building or electrical permit from the local authority, and many jurisdictions now use standardized solar permitting processes that shorten review to days rather than weeks. Your installer should handle plan submission, but preparation on your side means confirming HOA or architectural review requirements early, since some associations require design approval before permits are filed.",
+            "Utility interconnection is the second approval track. The utility reviews your proposed system size, confirms net metering or export arrangements, and issues permission to operate after installation passes inspection. Starting this application early matters because interconnection queues can add weeks to project timelines. When you are ready to move from preparation to action, the team at /contact can coordinate site assessment, design, permitting, and interconnection under a single schedule so nothing stalls between steps."
+          ]
+        }
+      ],
+      "deskLabel": "Architectural Solar",
+      "articleType": "how-to",
+      "keyTakeaways": [
+        "A professional energy audit and 12 months of utility bills establish the correct system size before design work begins.",
+        "Roof age, structural capacity, and orientation determine whether architectural solar integrates cleanly or requires preparatory work.",
+        "Pairing battery storage with the array during initial preparation avoids costly retrofits later.",
+        "Permitting and utility interconnection applications can take weeks, so starting them early protects your installation schedule."
+      ],
+      "materialsBox": {
+        "items": [
+          "Current baseline scope and requirements for how to prepare for architectural solar",
+          "Primary reference specifications and timeline constraints",
+          "Assigned owner for quality checks at each milestone"
+        ],
+        "heading": "Preparation Checklist"
+      },
+      "relatedLinks": [],
+      "categoryLabel": "Architectural Solar",
+      "readTimeMinutes": 6,
+      "featuredImageAlt": "How to Prepare for Architectural Solar? editorial illustration",
+      "featuredImageUrl": "/api/sites/98c2f65e-0747-4329-b851-5dae6e14c9fc/cpt?action=media&key=assets%2Fcpt%2F98c2f65e-0747-4329-b851-5dae6e14c9fc%2F3cf70090e800fc49.jpg"
+    },
+    "scaiArticleHtml": "<header class=\"scai-header\">\n  <nav aria-label=\"Breadcrumb\" class=\"scai-breadcrumb\">\n    <a href=\"/\">Home</a>\n    <span>/</span>\n    <a href=\"/blog\">Blog</a>\n  </nav>\n  <div data-component=\"scai-meta\" class=\"scai-meta-strip\">\n  <span class=\"scai-badge\">Architectural Solar</span>\n  <span class=\"scai-meta-sep\">·</span>\n  <span>By Architectural Solar</span>\n  <span class=\"scai-meta-sep\">·</span>\n  <span>6 min read</span>\n</div>\n  <h1 data-component=\"scai-h1\" class=\"scai-h1\">How to Prepare for Architectural Solar?</h1>\n</header>\n\n<div data-component=\"scai-overview\" class=\"scai-overview\">\n  <p class=\"scai-paragraph scai-lead\">Architectural solar differs from standard panel installations because the array becomes part of the building&#39;s design rather than an afterthought bolted to shingles. Preparing properly means evaluating roof structure, energy consumption patterns, aesthetic priorities, and electrical infrastructure before any equipment is ordered.</p>\n  <p class=\"scai-paragraph scai-lead\">This guide walks through the practical steps homeowners and commercial property owners should take before committing to a custom solar roof array, from energy audits to design consultations to permitting timelines. Following these steps reduces surprises, protects your investment, and shortens the path from contract to energized system.</p>\n</div>\n\n<nav data-component=\"scai-toc\" aria-label=\"Table of Contents\" class=\"scai-toc\">\n  <h3 class=\"scai-toc-title\">Table of Contents</h3>\n  <ol class=\"scai-toc-list\">\n      <li class=\"scai-toc-item\"><a href=\"#section-1\" class=\"scai-toc-link\">1. Explore How To Prepare For Architectural Solar?</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-2\" class=\"scai-toc-link\">2. What Should You Evaluate Before Design Begins?</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-3\" class=\"scai-toc-link\">3. How Do You Choose Panels That Fit Your Architecture?</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-4\" class=\"scai-toc-link\">4. Why Add Battery Storage During Preparation?</a></li>\n      <li class=\"scai-toc-item\"><a href=\"#section-5\" class=\"scai-toc-link\">5. Which Permits Come Before Installation Day?</a></li>\n  </ol>\n</nav>\n\n<aside data-component=\"scai-key-takeaways\" class=\"scai-box scai-key-takeaways\">\n  <h3 class=\"scai-box-title\">Key Takeaways</h3>\n  <ul class=\"scai-list\">\n    <li>A professional energy audit and 12 months of utility bills establish the correct system size before design work begins.</li>\n    <li>Roof age, structural capacity, and orientation determine whether architectural solar integrates cleanly or requires preparatory work.</li>\n    <li>Pairing battery storage with the array during initial preparation avoids costly retrofits later.</li>\n    <li>Permitting and utility interconnection applications can take weeks, so starting them early protects your installation schedule.</li>\n  </ul>\n</aside>\n\n<aside data-component=\"scai-materials-list\" class=\"scai-box scai-materials-list\">\n  <h3 class=\"scai-box-title\">Preparation Checklist</h3>\n  <ul class=\"scai-list\">\n    <li>Current baseline scope and requirements for how to prepare for architectural solar</li>\n    <li>Primary reference specifications and timeline constraints</li>\n    <li>Assigned owner for quality checks at each milestone</li>\n  </ul>\n</aside>\n\n<section id=\"section-1\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">Explore How To Prepare For Architectural Solar?</h2>\n  <p class=\"scai-paragraph\">Preparation for architectural solar starts with understanding what makes these systems different. Unlike rack-mounted panels added to an existing roofline, architectural arrays are designed alongside the building&#39;s geometry, materials, and visual character. That means the preparation phase is less about shopping for hardware and more about gathering the information a design team needs: roof dimensions, structural drawings, shading analysis, and a clear statement of your energy goals.</p>\n  <p class=\"scai-paragraph\">Begin by collecting twelve months of utility bills so your installer can calculate actual consumption rather than relying on estimates. Walk your property and note obstructions such as mature trees, neighboring structures, or chimney placements that cast shadows across roof planes. If you are planning other upgrades, such as an EV charger or a heat pump conversion, document those intentions now, because future load growth should shape system sizing from day one. Our team maintains additional preparation resources on the /blog page for readers who want deeper background before scheduling a site assessment.</p>\n  <ul class=\"scai-list\">\n    <li>Gather 12 months of utility bills for accurate load calculation</li>\n    <li>Document planned future loads such as EV charging or HVAC upgrades</li>\n    <li>Note shading sources and roof obstructions before the site visit</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Preparation is a data exercise first. The more accurate your consumption and site information, the more precise your architectural solar design will be.</blockquote>\n</section>\n\n<section id=\"section-2\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">What Should You Evaluate Before Design Begins?</h2>\n  <p class=\"scai-paragraph\">The roof itself is the first technical gate. Architectural solar performs best on roofs with 10 to 20 years of remaining service life, so if your roofing material is nearing replacement, complete that work before the array is installed. Structural capacity matters just as much: an engineer should confirm that rafters and sheathing can carry the added weight of modules, mounting systems, and, in some designs, integrated ballast. Orientation and pitch influence production, with south-facing planes typically delivering the strongest annual yield in northern hemisphere installations.</p>\n  <p class=\"scai-paragraph\">Electrical infrastructure deserves equal scrutiny. Older panels may lack the capacity or available breaker space required for a solar interconnection, and homes with 100-amp service often need a panel upgrade to support whole-home battery integration. Reviewing these items during preparation, rather than after equipment arrives, prevents change orders. Property owners weighing larger energy resilience projects can read our analysis at /blog/5-signs-you-need-commercial-microgrids to understand when storage and microgrid architecture make sense alongside solar.</p>\n  <ul class=\"scai-list\">\n    <li>Confirm remaining roof service life exceeds 10 years</li>\n    <li>Commission a structural review of rafter and sheathing capacity</li>\n    <li>Verify electrical panel amperage and available interconnection space</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Roof condition and panel capacity are the two most common sources of mid-project change orders. Resolve both before design work begins.</blockquote>\n</section>\n\n<section id=\"section-3\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">How Do You Choose Panels That Fit Your Architecture?</h2>\n  <p class=\"scai-paragraph\">Because architectural solar is visible by design, module selection is an aesthetic decision as much as an engineering one. Black-on-black monocrystalline modules remain the most popular choice for modern residential rooflines, while building-integrated options such as solar shingles or in-roof mounting flush the array into the plane of the roof. Consider module dimensions relative to your roof geometry: larger modules cover area faster with fewer seams, but smaller modules allow cleaner layouts around dormers, skylights, and hips.</p>\n  <p class=\"scai-paragraph\">Efficiency ratings, temperature coefficients, and warranty terms should be compared across at least three manufacturers before committing. Premium modules in the 21 to 23 percent efficiency range produce more energy per square foot, which matters on constrained roof planes. Ask prospective installers for production modeling that shows estimated annual kilowatt-hours under your specific shading and orientation conditions, not generic marketing figures. A design-build firm that presents side-by-side layout renderings gives you the clearest picture of how each option will look from the street.</p>\n  <ul class=\"scai-list\">\n    <li>Compare at least three module manufacturers on efficiency and warranty</li>\n    <li>Request street-level renderings of proposed array layouts</li>\n    <li>Match module size to roof geometry around dormers and skylights</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Request production modeling specific to your roof, not manufacturer brochures. Real shading and orientation data change the numbers significantly.</blockquote>\n</section>\n\n<section id=\"section-4\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">Why Add Battery Storage During Preparation?</h2>\n  <p class=\"scai-paragraph\">Whole-home lithium battery storage is easiest and most economical to plan alongside the solar array rather than retrofitting later. During preparation, decide whether your priority is backup power for essential circuits, whole-home resilience, or time-of-use bill optimization, because those goals determine battery capacity and wiring architecture. A typical residential installation pairs a 10 to 16 kWh battery with the array, while properties with EV charging or higher loads may justify 20 kWh or more.</p>\n  <p class=\"scai-paragraph\">Storage also changes how the system interacts with the grid. With a battery, excess daytime production charges the battery first, then exports surplus power, and during outages the home can island from the utility entirely. Planning conduit runs, transfer switch locations, and battery placement during the preparation phase keeps equipment in code-compliant, weather-protected locations that also satisfy aesthetic preferences. Property owners who delay storage decisions often face added labor costs when walls are reopened and panels are reconfigured, so treat storage as a preparation-stage decision even if installation happens in phases.</p>\n  <ul class=\"scai-list\">\n    <li>Define backup priorities: essential circuits, whole home, or bill optimization</li>\n    <li>Size storage against actual evening consumption from utility data</li>\n    <li>Reserve code-compliant, weather-protected space for battery equipment</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Deciding on storage during preparation, even if you install it later, saves significant retrofit labor and electrical rework.</blockquote>\n</section>\n\n<section id=\"section-5\" class=\"scai-section\">\n  <h2 data-component=\"scai-h2\" class=\"scai-h2\">Which Permits Come Before Installation Day?</h2>\n  <p class=\"scai-paragraph\">Permitting is the longest lead-time item in most architectural solar projects. Residential installations typically require a building or electrical permit from the local authority, and many jurisdictions now use standardized solar permitting processes that shorten review to days rather than weeks. Your installer should handle plan submission, but preparation on your side means confirming HOA or architectural review requirements early, since some associations require design approval before permits are filed.</p>\n  <p class=\"scai-paragraph\">Utility interconnection is the second approval track. The utility reviews your proposed system size, confirms net metering or export arrangements, and issues permission to operate after installation passes inspection. Starting this application early matters because interconnection queues can add weeks to project timelines. When you are ready to move from preparation to action, the team at /contact can coordinate site assessment, design, permitting, and interconnection under a single schedule so nothing stalls between steps.</p>\n  <ul class=\"scai-list\">\n    <li>Confirm HOA or architectural review requirements before filing permits</li>\n    <li>Ask your installer to submit utility interconnection applications early</li>\n    <li>Schedule inspections promptly to trigger permission to operate</li>\n  </ul>\n  <blockquote class=\"scai-callout\">Permits and interconnection approvals run on parallel timelines. Starting both early is the single best way to protect your installation date.</blockquote>\n</section>\n\n<aside data-component=\"scai-pro-tips\" class=\"scai-box\">\n  <h3 class=\"scai-box-title\">Practical Execution Tips</h3>\n  <ul class=\"scai-list\">\n    <li>Verify core assumptions with real measurements before scaling.</li>\n    <li>Keep each review step focused on a single testable outcome.</li>\n    <li>Document exceptions early so follow-up teams stay aligned.</li>\n  </ul>\n</aside>\n\n<div data-component=\"scai-cta-box\" class=\"scai-cta-box\">\n  <div class=\"scai-cta-copy\">\n    <h3 data-component=\"scai-cta-title\" class=\"scai-cta-title\">Need Architectural Solar &amp; Home Battery Storage Installation Help?</h3>\n    <p class=\"scai-cta-text\">Solstice Grid Systems provides transparent scope reviews, scheduling, and reliable execution for every client engagement.</p>\n  </div>\n  <div class=\"scai-cta-actions\">\n    <button type=\"button\" data-open-quote=\"How to Prepare for Architectural Solar?\" data-quote-mode=\"quote\" class=\"scai-cta-btn\">Request a Quote</button>\n    <a href=\"/contact\" class=\"scai-cta-btn-secondary\">Contact Us</a>\n  </div>\n</div>\n\n<section data-component=\"scai-faq\" class=\"scai-faq\">\n  <h2 class=\"scai-faq-title\">Frequently Asked Questions</h2>\n  <div class=\"scai-faq-list\">\n    <details class=\"scai-faq-item\" open>\n      <summary class=\"scai-faq-question\">How long does preparation for architectural solar usually take?</summary>\n      <p class=\"scai-faq-answer\">Most residential projects spend two to four weeks in preparation, covering the site assessment, structural review, energy modeling, and design renderings. Permitting and utility interconnection add additional time, often two to six weeks depending on your jurisdiction.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">Do I need to replace my roof before installing architectural solar?</summary>\n      <p class=\"scai-faq-answer\">Not always, but roofs with less than 10 years of remaining service life should be replaced or repaired first. Removing and reinstalling an array later costs far more than completing roofing work before the initial installation.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">Can I prepare for battery storage even if I install it later?</summary>\n      <p class=\"scai-faq-answer\">Yes. Planning conduit routes, panel capacity, and battery placement during the solar design phase makes a future storage addition straightforward and far less expensive than a full retrofit.</p>\n    </details>\n    <details class=\"scai-faq-item\">\n      <summary class=\"scai-faq-question\">What documents should I have ready for the first consultation?</summary>\n      <p class=\"scai-faq-answer\">Bring twelve months of utility bills, roof age information, photos of your electrical panel, and any HOA guidelines. These allow the design team to produce an accurate system proposal on the first pass.</p>\n    </details>\n  </div>\n</section>\n\n<section data-component=\"scai-closing\" class=\"scai-closing\">\n  <h2 class=\"scai-h2\">Ready to Start Your Architectural Solar Project?</h2>\n  <p class=\"scai-paragraph\">Preparation is what separates a solar array that merely works from one that performs, looks intentional, and holds its value for decades. By assembling your consumption data, evaluating roof and electrical readiness, deciding on storage early, and starting permits without delay, you give your design team everything needed to deliver a precise, high-performing architectural solar system. Solstice Grid Systems guides property owners through every preparation step, from the first site assessment to permission to operate, with custom arrays and battery integration built for modern homes and commercial buildings. Reach out through our contact page to schedule your assessment and move your project from planning to production.</p>\n</section>",
+    "featuredImageUrl": "/assets/cpt/3cf70090e800fc49.webp",
+    "imagePromptVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/3cf70090e800fc49.webp",
+  "seoMetadata": {
+    "h1": "How to Prepare for Architectural Solar?",
+    "firstH2": "Explore How To Prepare For Architectural Solar?",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/blog/how-to-prepare-for-architectural-solar",
+        "name": "How to Prepare for Architectural Solar?",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover how to prepare for architectural solar with Solstice Grid Systems. Dependable quality and verified care in Austin. Reach our team today.",
+        "serviceType": "how to prepare for architectural solar"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does preparation for architectural solar usually take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most residential projects spend two to four weeks in preparation, covering the site assessment, structural review, energy modeling, and design renderings. Permitting and utility interconnection add additional time, often two to six weeks depending on your jurisdiction.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to replace my roof before installing architectural solar?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Not always, but roofs with less than 10 years of remaining service life should be replaced or repaired first. Removing and reinstalling an array later costs far more than completing roofing work before the initial installation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I prepare for battery storage even if I install it later?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Planning conduit routes, panel capacity, and battery placement during the solar design phase makes a future storage addition straightforward and far less expensive than a full retrofit.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What documents should I have ready for the first consultation?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Bring twelve months of utility bills, roof age information, photos of your electrical panel, and any HOA guidelines. These allow the design team to produce an accurate system proposal on the first pass.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover how to prepare for architectural solar with Solstice Grid Systems. Dependable quality and verified care in Austin. Reach our team today."
+      }
+    ],
+    "metaTitle": "How To Prepare For Architectural Solar by Solstice",
+    "keywordDensity": 1.31,
+    "primaryKeyword": "how to prepare for architectural solar",
+    "metaDescription": "Discover how to prepare for architectural solar with Solstice Grid Systems. Dependable quality and verified care in Austin. Reach our team today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:53:43.941Z"
+}

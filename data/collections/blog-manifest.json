@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T19:54:47.071Z",
+  "posts": [
+    {
+      "id": "dd04e62a-01fd-4c06-bcfa-37bf52b834af",
+      "title": "How to Choose Architectural Solar Services",
+      "slug": "how-to-choose-architectural-solar-services",
+      "url": "/blog/how-to-choose-architectural-solar-services",
+      "categorySlug": "architectural-solar",
+      "categoryName": "Architectural Solar",
+      "tags": [],
+      "excerpt": "Choosing an architectural solar provider requires evaluating design capability, credentials, storage expertise, warranties, and transparent cost structures.",
+      "featuredImageUrl": "/assets/cpt/2a5a8aaf2eafdaea.webp",
+      "updatedAt": "2026-12-09T19:53:48.104Z"
+    },
+    {
+      "id": "036014c4-353f-4a6f-a50b-a586e7d11352",
+      "title": "Architectural Solar Cost Breakdown",
+      "slug": "architectural-solar-cost-breakdown",
+      "url": "/blog/architectural-solar-cost-breakdown",
+      "categorySlug": "architectural-solar",
+      "categoryName": "Architectural Solar",
+      "tags": [],
+      "excerpt": "A clear architectural solar cost breakdown covering panels, custom mounting, inverters, labor, and permitting so buyers can budget with confidence.",
+      "featuredImageUrl": "/assets/cpt/1b4b090c81b229f9.webp",
+      "updatedAt": "2026-12-09T19:53:24.578Z"
+    },
+    {
+      "id": "bcbafffe-7d6a-4cc3-b37c-db5e376195ec",
+      "title": "Architectural Solar vs Whole-Home Battery",
+      "slug": "architectural-solar-vs-whole-home-battery",
+      "url": "/blog/architectural-solar-vs-whole-home-battery",
+      "categorySlug": "whole-home-battery",
+      "categoryName": "Whole-Home Battery",
+      "tags": [],
+      "excerpt": "Architectural solar and whole-home battery storage solve different energy problems, and understanding their differences helps homeowners invest wisely.",
+      "featuredImageUrl": "/assets/cpt/8df624a13a696231.webp",
+      "updatedAt": "2026-12-09T19:53:27.198Z"
+    },
+    {
+      "id": "f71720e1-9869-4cad-adf8-70f6c02561a5",
+      "title": "How to Prepare for Architectural Solar?",
+      "slug": "how-to-prepare-for-architectural-solar",
+      "url": "/blog/how-to-prepare-for-architectural-solar",
+      "categorySlug": "architectural-solar",
+      "categoryName": "Architectural Solar",
+      "tags": [],
+      "excerpt": "Preparing for architectural solar means assessing your roof, energy use, budget, and design goals before installation begins.",
+      "featuredImageUrl": "/assets/cpt/3cf70090e800fc49.webp",
+      "updatedAt": "2026-12-09T19:53:43.941Z"
+    },
+    {
+      "id": "803bffb8-f2df-4ee4-b198-8d708a3ba797",
+      "title": "5 Signs You Need Commercial Microgrids",
+      "slug": "5-signs-you-need-commercial-microgrids",
+      "url": "/blog/5-signs-you-need-commercial-microgrids",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [],
+      "excerpt": "These five operational warning signs show commercial property owners when a microgrid with solar plus storage becomes the smarter infrastructure choice.",
+      "featuredImageUrl": "/assets/cpt/4a06fc916900763c.webp",
+      "updatedAt": "2026-12-09T19:53:31.491Z"
+    },
+    {
+      "id": "7dfdf95a-9b96-4c0d-98eb-ffe9a18f3af5",
+      "title": "How Long Does Architectural Solar Take?",
+      "slug": "how-long-does-architectural-solar-take",
+      "url": "/blog/how-long-does-architectural-solar-take",
+      "categorySlug": "architectural-solar",
+      "categoryName": "Architectural Solar",
+      "tags": [],
+      "excerpt": "Architectural solar projects typically take eight to fourteen weeks from the first design consultation through final utility permission to operate.",
+      "featuredImageUrl": "/assets/cpt/34a57c186c5afc88.webp",
+      "updatedAt": "2026-12-09T19:53:51.730Z"
+    },
+    {
+      "id": "5def5a1f-e5c4-486d-9d1d-cadb3187c4d8",
+      "title": "7 Maintenance Mistakes in Architectural Solar",
+      "slug": "7-maintenance-mistakes-in-architectural",
+      "url": "/blog/7-maintenance-mistakes-in-architectural",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [],
+      "excerpt": "Seven avoidable maintenance mistakes in architectural solar systems can quietly erode output, shorten battery life, and turn warranty claims into disputes.",
+      "featuredImageUrl": "/assets/cpt/ebe2ad6efe4ce982.webp",
+      "updatedAt": "2026-12-09T19:54:03.533Z"
+    },
+    {
+      "id": "5b683199-f580-4770-bbeb-1f11ad8169a8",
+      "title": "What Affects Architectural Solar Pricing Most?",
+      "slug": "what-affects-architectural-solar-pricing",
+      "url": "/blog/what-affects-architectural-solar-pricing",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [],
+      "excerpt": "Architectural solar pricing depends on roof complexity, panel selection, storage capacity, and permitting, so understanding each factor helps buyers budget.",
+      "featuredImageUrl": "/assets/cpt/893bb70cfb175bcc.webp",
+      "updatedAt": "2026-12-09T19:54:07.167Z"
+    },
+    {
+      "id": "0369257a-4604-49a4-95ac-fac7fc57d8dc",
+      "title": "How to Maintain Commercial Microgrids",
+      "slug": "how-to-maintain-commercial-microgrids",
+      "url": "/blog/how-to-maintain-commercial-microgrids",
+      "categorySlug": "commercial-microgrids",
+      "categoryName": "Commercial Microgrids",
+      "tags": [],
+      "excerpt": "How to Maintain Commercial Microgrids examines the essential standards, practical workflows, and decision criteria behind how to maintain commercial.",
+      "featuredImageUrl": "/assets/cpt/b6f413d9658231c0.webp",
+      "updatedAt": "2026-12-09T19:54:46.656Z"
+    },
+    {
+      "id": "00da75b1-7ba1-4eab-91c7-3491e0b2ba58",
+      "title": "Architectural Solar Planning in Austin",
+      "slug": "architectural-solar-planning-in-austin",
+      "url": "/blog/architectural-solar-planning-in-austin",
+      "categorySlug": "ev-charger-integration",
+      "categoryName": "EV Charger Integration",
+      "tags": [],
+      "excerpt": "Architectural solar planning in Austin shapes how custom roof arrays, battery storage, and EV integration perform across Central Texas properties.",
+      "featuredImageUrl": "/assets/cpt/19a9dd847508f84a.webp",
+      "updatedAt": "2026-12-09T19:54:30.684Z"
+    }
+  ]
+}

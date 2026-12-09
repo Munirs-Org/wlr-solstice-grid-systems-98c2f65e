@@ -1,0 +1,296 @@
+{
+  "id": "f64e5f3a-9c81-40ba-abde-faa69f77f506",
+  "title": "Architectural Solar Arrays in Austin",
+  "slug": "architectural-solar-arrays-austin",
+  "primaryKeyword": "architectural solar arrays in austin",
+  "categoryId": "961b1374-d455-4011-8e8b-1c5316e9f37b",
+  "categoryName": "Architectural Solar Arrays",
+  "categorySlug": "architectural-solar-arrays",
+  "tags": [
+    "austin",
+    "architectural-solar-arrays"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment",
+      "buttonLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Austin",
+      "buttonText": "Book a Site Assessment",
+      "description": "See what architectural solar arrays in Austin could do for your property. Schedule a free site assessment with Solstice Grid Systems and get a custom production model, battery sizing, and transparent pricing."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Architectural arrays use low-profile, integrated mounting and premium modules that sit flush with the roofline. The result is a clean, intentional look that complements modern Austin homes and typically satisfies HOA architectural review requirements.",
+        "question": "Will an architectural solar array look different from standard panels?"
+      },
+      {
+        "answer": "Your lithium battery stores excess solar production and powers critical loads during ERCOT outages or winter storm events. It also discharges during expensive time-of-use peak hours, reducing what you pay Austin Energy when rates are highest.",
+        "question": "How does battery storage help during Austin outages and peak pricing?"
+      },
+      {
+        "answer": "Clients typically qualify for the 30% federal solar tax credit plus Austin Energy rebates and interconnection benefits. We prepare and submit all incentive documentation as part of every project.",
+        "question": "What incentives are available for solar in Austin?"
+      },
+      {
+        "answer": "Yes. In addition to Austin, we serve surrounding communities including West Lake Hills. View our Austin service area page or contact us to confirm coverage for your address.",
+        "question": "Do you serve areas outside central Austin?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Austin",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Architectural Solar Arrays in Austin",
+      "subheadline": "Solstice Grid Systems designs and installs architectural solar arrays in Austin that elevate curb appeal while cutting energy costs. Pair custom roof arrays with whole-home battery storage for true energy independence."
+    },
+    "slots": {
+      "internalLinkHome": "Learn more about Solstice Grid Systems on our homepage.",
+      "internalLinkContact": "Ready to start? Reach us through our contact page.",
+      "internalLinkWestLakeHills": "We also serve neighboring communities, including architectural solar arrays in West Lake Hills.",
+      "internalLinkAustinServiceArea": "See our full Austin, TX service area coverage."
+    },
+    "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in Austin that elevate curb appeal while cutting energy costs. Pair custom roof arrays wit",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Austin property, capture drone imagery, analyze shading and roof structure, and review your utility bills and energy goals."
+        },
+        {
+          "title": "Custom Design & Permitting",
+          "stepNumber": 2,
+          "description": "Our engineers model production, design your architectural array and battery system, and handle all City of Austin permits, HOA submittals, and Austin Energy paperwork."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "Our in-house crews install, inspect, and commission your system, then activate monitoring so you can track production and savings in real time."
+        }
+      ],
+      "headline": "From Site Assessment to Power On"
+    },
+    "features": [
+      {
+        "title": "Custom Architectural Arrays",
+        "description": "Low-profile solar roof arrays engineered to complement modern and mid-century Austin architecture, designed to pass the strictest HOA review."
+      },
+      {
+        "title": "Whole-Home Battery Storage",
+        "description": "Lithium battery systems sized to your actual loads, keeping essentials powered through ERCOT outages and peak-rate hours."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Solar-native EV charging with optional vehicle-to-home backup, turning your car into part of your home's energy ecosystem."
+      }
+    ],
+    "overview": [
+      "Austin homeowners and businesses face rising electricity rates, grid strain during peak summer demand, and increasingly strict aesthetic expectations for modern architecture. Architectural solar arrays in Austin solve all three at once: low-profile, integrated roof arrays that generate clean power without the bulky rack-mounted look of traditional panels. Solstice Grid Systems specializes in custom solar design that respects the lines of your roof.",
+      "Our methodology begins with a detailed site assessment, including drone imagery, shading analysis, and a structural review of your roof planes. From there, our engineers model production against Austin Energy rate structures and design an array paired with lithium battery storage sized to your actual consumption patterns. Clients typically see 60 to 90 percent utility bill reduction and meaningful backup resilience during outages.",
+      "Every project is delivered by our in-house installation crews, permitted through the City of Austin, and commissioned with monitoring you can access from your phone. Whether you need a residential solar roof array, EV microgrid integration, or a commercial solar-plus-storage system, we handle design, permitting, installation, and interconnection under one roof."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical utility bill reduction",
+            "value": "60–90%"
+          },
+          {
+            "label": "Array performance warranty",
+            "value": "25+ yrs"
+          }
+        ],
+        "bullets": [
+          "Low-profile integrated arrays preserve architectural lines and pass HOA review",
+          "Battery storage hedges against ERCOT peak pricing and outages",
+          "Custom design handles complex roof planes and partial shading",
+          "Local permitting expertise with the City of Austin and Austin Energy"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Austin Properties Need Purpose-Built Solar Design",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Austin's housing stock blends mid-century homes, new custom builds, and modern commercial architecture, and each presents unique solar challenges. Standard panel arrays often clash with premium rooflines, fail HOA review in neighborhoods like West Lake Hills, or underperform due to complex roof geometry and intense summer sun. Generic installers frequently default to visible rail-mounted systems that compromise the very architecture that makes these properties valuable.",
+          "Meanwhile, Austin's grid faces growing stress: ERCOT summer peaks, winter storm outages, and time-of-use pricing that punishes afternoon consumption. Architectural solar arrays in Austin paired with whole-home battery storage address both problems simultaneously, generating power invisibly and storing it for the hours when the grid is most expensive or least reliable."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Solar Array",
+              "Custom architectural roof integration",
+              "Ballasted or penetrating rooftop systems"
+            ],
+            [
+              "Storage",
+              "Whole-home lithium battery backup",
+              "Demand-charge and peak-shaving storage"
+            ],
+            [
+              "EV Integration",
+              "Solar-native EV charging, V2H ready",
+              "Fleet charging microgrid design"
+            ],
+            [
+              "Monitoring",
+              "App-based production and battery tracking",
+              "Enterprise dashboards and reporting"
+            ]
+          ],
+          "headers": [
+            "System Component",
+            "Residential",
+            "Commercial"
+          ]
+        },
+        "bullets": [
+          "Drone and LiDAR shading analysis for precise array layout",
+          "Module-level electronics for complex roof geometry",
+          "Whole-home lithium battery sizing based on actual load data",
+          "EV microgrid and vehicle-to-home backup integration options"
+        ],
+        "eyebrow": "Technical Scope",
+        "heading": "Our Solar-Plus-Storage System Architecture",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice Grid Systems project starts with LiDAR-assisted shading analysis and a structural load review, then moves into custom array layout using premium low-profile modules matched to your roof material, whether standing seam metal, tile, or composition shingle. We integrate microinverter or optimized-string architecture so each roof plane performs independently, maximizing production on complex Austin rooflines.",
+          "On the storage side, we design whole-home lithium battery systems sized to your critical loads, with optional EV microgrid integration that lets your electric vehicle charge directly from solar production or serve as backup power. Commercial clients receive solar-plus-storage systems engineered for demand-charge reduction and peak shaving, with utility interconnection managed end to end."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical residential payback period",
+            "value": "8–11 yrs"
+          },
+          {
+            "label": "First-year commercial demand-charge reduction",
+            "value": "20–40%"
+          }
+        ],
+        "bullets": [
+          "Stamped engineering drawings and full permitting handled in-house",
+          "Austin Energy interconnection and rebate paperwork managed for you",
+          "Federal tax credit and local incentive documentation included",
+          "In-house installation crews for consistent quality and schedule control"
+        ],
+        "eyebrow": "Deliverables & Results",
+        "heading": "What Austin Clients Receive From Every Project",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Each engagement concludes with a fully commissioned, permitted, and inspected system, plus a complete deliverables package: stamped engineering plans, City of Austin permit approval, Austin Energy interconnection agreement, and 30% federal tax credit documentation. Our in-house crews, not subcontractors, complete every installation, which is why we consistently deliver prompt turnaround from contract to permission-to-operate.",
+          "Clients gain real-time monitoring showing production, consumption, battery state of charge, and estimated savings. Most residential systems in Austin reach payback in 8 to 11 years while adding measurable resale value, and our architectural approach means the array enhances rather than detracts from the property. Commercial clients typically see demand-charge reductions of 20 to 40 percent in the first year."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Confirm in-house engineering and design capability",
+          "Ask about employee crews versus subcontracted labor",
+          "Review HOA and architectural review experience",
+          "Require roof-specific production modeling, not estimates"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Choose a Solar Installer in Austin",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all solar companies are equipped for architectural work. When evaluating installers for architectural solar arrays in Austin, ask whether they design in-house or outsource engineering, whether crews are employees or subcontractors, and whether they have experience with HOA review in communities like West Lake Hills. Request production modeling specific to your roof, not generic estimates based on square footage.",
+          "Also verify battery expertise. Many installers bolt on storage as an afterthought; a properly designed solar-plus-storage system requires load calculations, transfer switch planning, and EV integration strategy from day one. Solstice Grid Systems provides all of this under one contract, with transparent pricing and a single point of accountability from site assessment to permission-to-operate."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Austin, TX",
+        "href": "/service-areas/austin-tx",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Austin, TX",
+      "href": "/service-areas/austin-tx"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+  "seoMetadata": {
+    "h1": "Architectural Solar Arrays in Austin",
+    "firstH2": "Explore Architectural Solar Arrays In Austin",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/architectural-solar-arrays-austin",
+        "name": "Architectural Solar Arrays in Austin",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover architectural solar arrays in austin with Solstice Grid Systems. Providing trusted solutions and prompt turnaround across Austin. Call today.",
+        "serviceType": "architectural solar arrays in austin"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Will an architectural solar array look different from standard panels?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Architectural arrays use low-profile, integrated mounting and premium modules that sit flush with the roofline. The result is a clean, intentional look that complements modern Austin homes and typically satisfies HOA architectural review requirements.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How does battery storage help during Austin outages and peak pricing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your lithium battery stores excess solar production and powers critical loads during ERCOT outages or winter storm events. It also discharges during expensive time-of-use peak hours, reducing what you pay Austin Energy when rates are highest.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What incentives are available for solar in Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Clients typically qualify for the 30% federal solar tax credit plus Austin Energy rebates and interconnection benefits. We prepare and submit all incentive documentation as part of every project.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside central Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. In addition to Austin, we serve surrounding communities including West Lake Hills. View our Austin service area page or contact us to confirm coverage for your address.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover architectural solar arrays in austin with Solstice Grid Systems. Providing trusted solutions and prompt turnaround across Austin. Call today."
+      }
+    ],
+    "metaTitle": "Architectural Solar Arrays In Austin | Solstice HQ |...",
+    "keywordDensity": 2.62,
+    "primaryKeyword": "architectural solar arrays in austin",
+    "metaDescription": "Discover architectural solar arrays in austin with Solstice Grid Systems. Providing trusted solutions and prompt turnaround across Austin. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:50:45.592Z"
+}

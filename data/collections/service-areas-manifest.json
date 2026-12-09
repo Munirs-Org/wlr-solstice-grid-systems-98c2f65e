@@ -1,0 +1,56 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T19:54:47.067Z",
+  "posts": [
+    {
+      "id": "078f353f-0c86-4b6b-a058-9dfade355f94",
+      "title": "Austin, TX",
+      "slug": "austin-tx",
+      "url": "/service-areas/austin-tx",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar roof arrays and whole-home battery storage engineered for Austin homes and businesses.",
+      "featuredImageUrl": "/assets/cpt/4a6a40b084ac16b7.webp",
+      "updatedAt": "2026-12-09T19:49:52.737Z"
+    },
+    {
+      "id": "9c02fcd3-5af3-4148-949e-8fd5b5b012b2",
+      "title": "West Lake Hills",
+      "slug": "west-lake-hills",
+      "url": "/service-areas/west-lake-hills",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar arrays and whole-home battery storage engineered for West Lake Hills properties.",
+      "featuredImageUrl": "/assets/cpt/2563351e506788bc.webp",
+      "updatedAt": "2026-12-09T19:50:06.293Z"
+    },
+    {
+      "id": "e03131bf-cc36-465e-95ae-8fb2ab9ee223",
+      "title": "Round Rock",
+      "slug": "round-rock",
+      "url": "/service-areas/round-rock",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar arrays engineered for Round Rock homes and businesses.",
+      "featuredImageUrl": "/assets/cpt/fb55a33b0a2200e1.webp",
+      "updatedAt": "2026-12-09T19:50:13.474Z"
+    },
+    {
+      "id": "11a71150-aec5-44bb-bed9-91efbd18fee5",
+      "title": "Cedar Park",
+      "slug": "cedar-park",
+      "url": "/service-areas/cedar-park",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Solstice Grid Systems provides dedicated Architectural Solar & Home Battery Storage Installation — Custom architectural solar roof arrays, whole-home lithium.",
+      "featuredImageUrl": "/assets/cpt/d66d14b4918eddf6.webp",
+      "updatedAt": "2026-12-09T19:50:10.934Z"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "20306297-2dea-4369-a34f-83f6a92bb20c",
+  "title": "Architectural Solar Arrays in Cedar Park",
+  "slug": "architectural-solar-arrays-cedar-park",
+  "primaryKeyword": "architectural solar arrays in cedar park",
+  "categoryId": "961b1374-d455-4011-8e8b-1c5316e9f37b",
+  "categoryName": "Architectural Solar Arrays",
+  "categorySlug": "architectural-solar-arrays",
+  "tags": [
+    "cedar-park",
+    "architectural-solar-arrays"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in Cedar Park",
+      "buttonLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Cedar%20Park",
+      "buttonText": "Book a Site Assessment",
+      "description": "See exactly what an architectural solar array could do for your home or business. Solstice Grid Systems will assess your property, model your production, and deliver a fixed proposal with no pressure."
+    },
+    "faqs": [
+      {
+        "answer": "Pricing depends on roof complexity, system size, and whether battery storage is included. Most residential projects fall between $25,000 and $60,000 before federal tax credits, and every site assessment includes a fixed, itemized proposal with no obligation.",
+        "question": "How much do architectural solar arrays in Cedar Park cost?"
+      },
+      {
+        "answer": "Yes. Texas property code protects your right to install solar, and we prepare an HOA submission package with product specifications and installation drawings to streamline architectural review for your community.",
+        "question": "Will a solar array work with my HOA in Cedar Park?"
+      },
+      {
+        "answer": "Absolutely. When paired with whole-home lithium battery storage, your architectural solar array continues powering critical loads or the entire home during outages, with automatic switchover handled by the hybrid inverter.",
+        "question": "Can my system keep the house powered during an outage?"
+      },
+      {
+        "answer": "Most Cedar Park residential projects are completed within 6 to 10 weeks of signed approval, with the physical installation typically finished in two to four days depending on system scope and roof design.",
+        "question": "How long does installation take from approval to power on?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Cedar%20Park",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Architectural Solar Arrays in Cedar Park",
+      "subheadline": "Custom solar roof arrays engineered for Cedar Park homes and businesses. Seamless design, lithium storage, and lasting energy independence."
+    },
+    "slots": {
+      "internal_link_1": "Solstice Grid Systems home",
+      "internal_link_2": "Contact our team",
+      "internal_link_3": "Whole-home battery storage in Austin",
+      "internal_link_4": "Cedar Park service area",
+      "internal_link_1_url": "/",
+      "internal_link_2_url": "/contact",
+      "internal_link_3_url": "/local-services/whole-home-battery-storage-austin",
+      "internal_link_4_url": "/service-areas/cedar-park"
+    },
+    "excerpt": "Custom solar roof arrays engineered for Cedar Park homes and businesses. Seamless design, lithium storage, and lasting energy independence.",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Cedar Park property to analyze roof structure, shading, electrical capacity, and 12 months of usage data, then present a tailored system design and production estimate."
+        },
+        {
+          "title": "Engineering & Permitting",
+          "stepNumber": 2,
+          "description": "Our team produces stamped engineering plans, secures permits, manages HOA documentation, and files utility interconnection paperwork, keeping your project moving without you chasing anyone."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "Certified in-house crews install your array, batteries, and EV integration, then commission the system, complete inspections, and activate real-time monitoring so you can watch it perform."
+        }
+      ],
+      "headline": "From Site Assessment to Power On"
+    },
+    "features": [
+      {
+        "title": "Roof-Integrated Array Design",
+        "description": "Flush-mounted and in-roof solar arrays engineered to follow your architecture, not fight it, while maximizing production on Cedar Park rooflines."
+      },
+      {
+        "title": "Whole-Home Lithium Storage",
+        "description": "Battery-backed systems sized to your real consumption data, delivering seamless backup power and protection against peak-rate pricing."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Smart EV charging that runs on your own solar production, schedules around utility rates, and can support vehicle-to-home backup."
+      }
+    ],
+    "overview": [
+      "Solstice Grid Systems designs and installs architectural solar arrays in Cedar Park for homeowners and commercial property owners who refuse to compromise on aesthetics. Unlike bolt-on panel racks, our low-profile roof-integrated arrays are engineered to complement modern Texas architecture while maximizing production under the intense Central Texas sun.",
+      "Every project begins with a detailed site assessment covering roof geometry, shading analysis, structural capacity, and household or commercial load profiles. From there, our NABCEP-certified team builds a system that pairs custom solar arrays with whole-home lithium battery storage, EV microgrid integration, and intelligent energy management.",
+      "The result is measurable: Cedar Park clients routinely offset 90% or more of annual grid consumption, gain backup power during outages, and add long-term resale value to their properties. We handle permitting, utility interconnection with the local grid authority, and post-installation monitoring so your system performs from day one."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical annual grid offset for battery-backed Cedar Park installs",
+            "value": "90%+"
+          },
+          {
+            "label": "Expected module lifespan with performance warranty",
+            "value": "25–30 yrs"
+          }
+        ],
+        "table": {
+          "rows": [
+            [
+              "Visual profile",
+              "Bulky, raised above roof plane",
+              "Flush or in-roof, flush with roofline"
+            ],
+            [
+              "Wind & hail resilience",
+              "Exposed racking, variable",
+              "Engineered for regional wind/hail loads"
+            ],
+            [
+              "Battery integration",
+              "Often an afterthought",
+              "Designed in from day one"
+            ],
+            [
+              "HOA approval",
+              "Frequent friction",
+              "Documentation package included"
+            ]
+          ],
+          "headers": [
+            "Approach",
+            "Standard Rack-Mount",
+            "Solstice Architectural Array"
+          ]
+        },
+        "bullets": [
+          "Low-profile arrays that preserve modern rooflines and satisfy HOA design standards",
+          "Hail-rated modules engineered for Central Texas storm exposure",
+          "Battery-ready designs that hedge against peak-rate pricing and outages",
+          "Structural and shading analysis included in every site assessment"
+        ],
+        "eyebrow": "The Cedar Park Context",
+        "heading": "Why Architectural Solar Arrays in Cedar Park Demand a Custom Approach",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Cedar Park's housing stock is defined by contemporary builds, steep rooflines, standing-seam metal, and complex tile profiles that standard panel racks handle poorly. Generic installers often default to bulky surface-mounted arrays that interrupt rooflines, create wind-load vulnerabilities, and detract from curb appeal in HOA-governed neighborhoods.",
+          "Central Texas also brings its own engineering realities: hail exposure, summer peak demand pricing, and grid reliability concerns that make battery-backed solar a practical necessity rather than a luxury. Our architectural solar arrays are specified for these exact conditions, with flush-mounted or in-roof integration and hail-rated module glass."
+        ]
+      },
+      {
+        "id": "architecture",
+        "stats": [
+          {
+            "label": "Battery warranty coverage on our lithium storage platforms",
+            "value": "10+ yrs"
+          },
+          {
+            "label": "Remote system monitoring and performance alerting",
+            "value": "24/7"
+          }
+        ],
+        "bullets": [
+          "Load-profile modeling using real utility interval data",
+          "Lithium iron phosphate battery options with 10+ year warranties",
+          "Smart EV charging tied to live solar production",
+          "Hybrid inverters enabling seamless grid-tied and backup operation"
+        ],
+        "eyebrow": "System Design",
+        "heading": "Technical Architecture: Arrays, Storage, and EV Microgrids",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Each Solstice system is built as an integrated energy platform, not a panel count. We size the array against your actual 12-month consumption data, then pair it with lithium battery capacity matched to your critical loads, whether that's whole-home backup or essentials-only resilience during an outage.",
+          "For households with electric vehicles, we design EV microgrid integration that lets your vehicle charge directly from solar production, schedule charging around utility rates, and, in select configurations, provide vehicle-to-home backup. Commercial clients receive solar-plus-storage systems engineered for demand-charge reduction and operational continuity."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical timeline to measurable utility bill impact",
+            "value": "30–60 days"
+          },
+          {
+            "label": "Of permits and interconnection paperwork handled in-house",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Stamped engineering drawings and full permitting management",
+          "Utility interconnection and inspection coordination",
+          "Real-time monitoring app with production and storage analytics",
+          "Complete warranty registration and maintenance documentation"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "What Your Cedar Park Solar Project Delivers",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Every engagement concludes with a fully commissioned, permitted, and utility-interconnected system. You receive stamped engineering plans, permit approval handled end-to-end, interconnection paperwork with the utility, and a monitoring platform that shows production, consumption, and battery state of charge in real time.",
+          "Clients typically see their first full billing cycle reflect the system's impact within 30 to 60 days of permission to operate. We also provide a documented maintenance plan, warranty registration on every component, and a dedicated point of contact for the life of the system."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Confirm in-house, certified installation crews",
+          "Demand written production estimates tied to your actual usage data",
+          "Verify warranty registration and local service availability",
+          "Review comparable local project references before committing"
+        ],
+        "eyebrow": "Choosing Well",
+        "heading": "How to Evaluate a Solar Installer in Cedar Park",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Before signing with any installer, verify three things: who performs the actual installation, how the system is engineered for your specific roof and loads, and what happens when something needs service. Subcontracted crews and one-size-fits-all designs are the most common sources of long-term performance problems.",
+          "Ask for production guarantees in writing, confirm battery and inverter warranty terms are registered in your name, and request references from comparable Cedar Park projects. Solstice Grid Systems provides all of this upfront, because architectural solar is a 25-year investment that deserves 25-year accountability."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Cedar Park",
+        "href": "/service-areas/cedar-park",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Cedar Park",
+      "href": "/service-areas/cedar-park"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+  "seoMetadata": {
+    "h1": "Architectural Solar Arrays in Cedar Park",
+    "firstH2": "Explore Architectural Solar Arrays In Cedar Park",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/architectural-solar-arrays-cedar-park",
+        "name": "Architectural Solar Arrays in Cedar Park",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover architectural solar arrays in cedar park with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+        "serviceType": "architectural solar arrays in cedar park"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much do architectural solar arrays in Cedar Park cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pricing depends on roof complexity, system size, and whether battery storage is included. Most residential projects fall between $25,000 and $60,000 before federal tax credits, and every site assessment includes a fixed, itemized proposal with no obligation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will a solar array work with my HOA in Cedar Park?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Texas property code protects your right to install solar, and we prepare an HOA submission package with product specifications and installation drawings to streamline architectural review for your community.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can my system keep the house powered during an outage?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. When paired with whole-home lithium battery storage, your architectural solar array continues powering critical loads or the entire home during outages, with automatic switchover handled by the hybrid inverter.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take from approval to power on?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Cedar Park residential projects are completed within 6 to 10 weeks of signed approval, with the physical installation typically finished in two to four days depending on system scope and roof design.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover architectural solar arrays in cedar park with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Architectural Solar Arrays In Cedar Park: Solstice |...",
+    "keywordDensity": 1.95,
+    "primaryKeyword": "architectural solar arrays in cedar park",
+    "metaDescription": "Discover architectural solar arrays in cedar park with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:51:22.795Z"
+}

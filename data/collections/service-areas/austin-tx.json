@@ -1,0 +1,306 @@
+{
+  "id": "078f353f-0c86-4b6b-a058-9dfade355f94",
+  "title": "Austin, TX",
+  "slug": "austin-tx",
+  "primaryKeyword": "architectural solar in austin",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in Austin",
+      "buttonLink": "/contact?service=Architectural%20Solar%20in%20Austin",
+      "buttonText": "Book a Site Assessment",
+      "description": "See what architectural solar in austin could look like on your property. Schedule a site assessment with Solstice Grid Systems and receive a custom production model, storage plan, and transparent timeline."
+    },
+    "faqs": [
+      {
+        "answer": "Most residential projects move from signed design to energized system in four to eight weeks, with on-roof installation typically taking two to four days. Timelines depend on City of Austin permitting and Austin Energy interconnection review, which we manage on your behalf.",
+        "question": "How long does an architectural solar installation take in Austin?"
+      },
+      {
+        "answer": "No. We specialize in architectural solar, using low-profile racking, in-roof mounting where appropriate, color-matched modules, and concealed conduit. The goal is an array that reads as part of the building design, and we show you elevation drawings before installation begins.",
+        "question": "Will solar panels ruin the look of my roof?"
+      },
+      {
+        "answer": "Battery storage is optional but valuable in Austin. It keeps essential circuits powered during grid outages and shifts your consumption away from evening peak-rate windows. We size storage from your actual interval usage data so you only pay for the capacity you need.",
+        "question": "Do I need battery storage with my solar system in Austin?"
+      },
+      {
+        "answer": "Yes. Solstice Grid Systems handles City of Austin permitting, structural documentation, and Austin Energy interconnection applications end to end, so you never navigate the paperwork yourself.",
+        "question": "Do you handle permits and utility paperwork?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Architectural%20Solar%20in%20Austin",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Architectural Solar in Austin",
+      "subheadline": "Custom architectural solar roof arrays and whole-home battery storage engineered for Austin homes and businesses. One team handles design, permitting, installation, and lifetime monitoring."
+    },
+    "slots": {
+      "internalLinks": "/service-areas, /contact, /service-areas/west-lake-hills, /local-services/architectural-solar-arrays-austin, /local-services/whole-home-battery-storage-austin, /local-services/commercial-microgrids-austin, /local-services/ev-charger-integration-austin, /local-services/solar-maintenance-and-monitoring-austin"
+    },
+    "excerpt": "Custom architectural solar roof arrays and whole-home battery storage engineered for Austin homes and businesses. One team handles design, permitting, installat",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Austin property, survey the roof with drone imaging, review structural conditions, and model production using local irradiance data."
+        },
+        {
+          "title": "Design and Permitting",
+          "stepNumber": 2,
+          "description": "You receive elevation drawings, a storage and EV integration plan, and a fixed timeline while we manage City of Austin permitting and Austin Energy interconnection."
+        },
+        {
+          "title": "Install, Energize, Monitor",
+          "stepNumber": 3,
+          "description": "Our crews install the array and storage, pass inspection, configure monitoring, and hand over as-built documentation with a maintenance schedule."
+        }
+      ],
+      "headline": "From Site Assessment to Energized System"
+    },
+    "features": [
+      {
+        "title": "Architectural Roof Integration",
+        "description": "Low-profile racking, in-roof mounting options, and color-matched modules designed to complement Austin homes rather than sit on top of them."
+      },
+      {
+        "title": "Whole-Home Lithium Storage",
+        "description": "Battery systems sized from your real usage data to carry essential loads through outages and shift consumption away from Austin's evening peak rates."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Smart EV charging tied to solar production and battery reserves, so your vehicles charge on sunshine instead of peak-priced grid power."
+      }
+    ],
+    "overview": [
+      "Austin property owners increasingly want solar that performs as beautifully as it generates. Solstice Grid Systems delivers architectural solar in austin through custom roof-integrated arrays, low-profile panel placement, and clean conduit routing that respects the lines of modern and mid-century homes alike. Every design begins with a structural and shading assessment so the finished system looks intentional, not bolted on.",
+      "Beyond aesthetics, we engineer for Texas grid realities. Whole-home lithium battery storage keeps essential loads running through Austin Energy outages and summer peak-rate windows, while EV microgrid integration ties charging into your production profile. Commercial clients benefit from solar-plus-storage systems sized to offset demand charges across Austin's long cooling season.",
+      "Our Austin workflow covers everything locally: site assessment, structural review, City of Austin permitting, Austin Energy interconnection, installation, and ongoing monitoring. Clients receive a production forecast, a transparent timeline, and a single point of contact from first walkthrough to final inspection, with measurable outcomes reported in kilowatt-hours and avoided utility costs."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Days of usable solar production annually in Austin",
+            "value": "300+"
+          },
+          {
+            "label": "Typical evening peak-rate window batteries offset",
+            "value": "2–4 hrs"
+          }
+        ],
+        "bullets": [
+          "Design-first arrays matched to roof geometry and architectural style",
+          "Hail-rated modules and high-temperature efficiency tolerances",
+          "Battery-backed resilience for Austin Energy outage windows",
+          "HOA and City of Austin design-standard compliance handled for you"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why Architectural Solar in Austin Demands a Custom Approach",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Austin's housing stock ranges from historic Hyde Park bungalows to glass-and-steel builds in West Lake Hills, and no two roofs present the same structural or shading profile. Generic solar packages often ignore orientation, ridge lines, and homeowner association design standards, producing arrays that underperform or clash with the architecture. Architectural solar in austin requires a design-first methodology that treats the array as part of the building envelope.",
+          "The local climate adds technical pressure. Central Texas delivers intense summer insolation, hail exposure, and grid stress during peak demand months. Systems must be specified for high-temperature efficiency, impact-rated glazing, and battery-backed resilience. Solstice Grid Systems models these variables during design so clients know exactly how their array will perform in August, not just on paper in spring."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Solar Array",
+              "Roof-integrated architectural layout",
+              "Ballasted or attached rooftop arrays"
+            ],
+            [
+              "Storage",
+              "Whole-home lithium backup",
+              "Demand-charge and critical-load storage"
+            ],
+            [
+              "EV Integration",
+              "Level 2 charger on solar schedule",
+              "Fleet-ready microgrid charging"
+            ],
+            [
+              "Monitoring",
+              "Panel-level app monitoring",
+              "Dashboard with demand analytics"
+            ]
+          ],
+          "headers": [
+            "System Component",
+            "Residential Scope",
+            "Commercial Scope"
+          ]
+        },
+        "bullets": [
+          "Drone survey, shading analysis, and structural review",
+          "In-roof or low-profile mounting with color-matched modules",
+          "Lithium storage sized from your real interval usage data",
+          "EV charger and microgrid integration with smart scheduling"
+        ],
+        "eyebrow": "System Scope",
+        "heading": "What Our Austin Solar and Storage Systems Include",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Each Austin engagement starts with a drone-assisted roof survey and structural review, followed by a production model calibrated to local irradiance data. From there we specify low-profile racking or true in-roof mounting, module colors matched to your roofing material, and concealed conduit runs. Whole-home lithium battery storage is sized against your actual interval usage data, not generic averages.",
+          "For properties with electric vehicles, we integrate EV charging into the microgrid so charging schedules follow solar production and off-peak battery reserves. Commercial clients receive solar-plus-storage designs that target demand-charge reduction and backup for critical circuits. Every scope includes City of Austin permitting, Austin Energy interconnection paperwork, and post-installation monitoring configuration."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical annual utility offset, residential Austin installs",
+            "value": "70–100%"
+          },
+          {
+            "label": "Standard module performance warranty coverage",
+            "value": "25 yr"
+          }
+        ],
+        "bullets": [
+          "Documented production forecast with quarterly variance reporting",
+          "70–100% typical annual consumption offset for residential systems",
+          "As-built drawings, warranties, and monitoring configured at handoff",
+          "Ongoing maintenance plans covering inspection and cleaning"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "Measurable Results Austin Clients Can Expect",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A completed Solstice Grid Systems project in Austin delivers more than hardware. Clients receive a documented production forecast, as-built electrical drawings, warranty registration for modules and batteries, and monitoring access configured before we leave site. Most residential systems reach meaningful offset within the first full billing cycle, with battery dispatch reducing evening peak consumption.",
+          "We track outcomes against the original model and report variances quarterly. Typical Austin residential installations offset 70 to 100 percent of annual consumption depending on roof area and storage configuration, while commercial solar-plus-storage clients commonly see double-digit reductions in demand charges during the cooling season. Maintenance and monitoring plans keep performance degradation within manufacturer specifications."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Demand address-specific production modeling, not averages",
+          "Confirm in-house structural review and design drawings",
+          "Verify permitting and interconnection are handled end to end",
+          "Choose a partner with local maintenance and monitoring response"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Choose an Austin Solar and Storage Partner",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "When comparing providers for architectural solar in austin, ask for production modeling specific to your address, not a generic estimate. Verify who performs the structural review, whether battery sizing uses your actual usage data, and how the firm handles City of Austin permitting and Austin Energy interconnection. A design-led firm will show you elevation drawings and module placement before any contract is signed.",
+          "Also weigh long-term service. Solar arrays last decades, so the partner you choose should offer local maintenance, monitoring response, and warranty administration. Solstice Grid Systems provides dedicated client care from a single point of contact, scheduled maintenance visits, and remote performance diagnostics, so your system keeps delivering the returns modeled on day one."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/cpt/4a6a40b084ac16b7.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Architectural Solar Arrays in Austin",
+        "href": "/local-services/architectural-solar-arrays-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Whole Home Battery Storage in Austin",
+        "href": "/local-services/whole-home-battery-storage-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Commercial Microgrids in Austin",
+        "href": "/local-services/commercial-microgrids-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "EV Charger Integration in Austin",
+        "href": "/local-services/ev-charger-integration-austin",
+        "kind": "local_service"
+      },
+      {
+        "label": "Solar Maintenance & Monitoring in Austin",
+        "href": "/local-services/solar-maintenance-and-monitoring-austin",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/4a6a40b084ac16b7.webp",
+  "seoMetadata": {
+    "h1": "Architectural Solar in Austin",
+    "firstH2": "Explore Architectural Solar In Austin",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/service-areas/austin-tx",
+        "name": "Architectural Solar in Austin",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover architectural solar in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now.",
+        "serviceType": "architectural solar in austin"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does an architectural solar installation take in Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most residential projects move from signed design to energized system in four to eight weeks, with on-roof installation typically taking two to four days. Timelines depend on City of Austin permitting and Austin Energy interconnection review, which we manage on your behalf.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will solar panels ruin the look of my roof?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. We specialize in architectural solar, using low-profile racking, in-roof mounting where appropriate, color-matched modules, and concealed conduit. The goal is an array that reads as part of the building design, and we show you elevation drawings before installation begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need battery storage with my solar system in Austin?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Battery storage is optional but valuable in Austin. It keeps essential circuits powered during grid outages and shifts your consumption away from evening peak-rate windows. We size storage from your actual interval usage data so you only pay for the capacity you need.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you handle permits and utility paperwork?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Solstice Grid Systems handles City of Austin permitting, structural documentation, and Austin Energy interconnection applications end to end, so you never navigate the paperwork yourself.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover architectural solar in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Architectural Solar In Austin by Solstice - Center |...",
+    "keywordDensity": 1.81,
+    "primaryKeyword": "architectural solar in austin",
+    "metaDescription": "Discover architectural solar in austin with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:49:52.737Z"
+}

@@ -1,0 +1,290 @@
+{
+  "id": "2653e717-6557-4354-a70a-6c47d2ec5d5b",
+  "title": "Architectural Solar Arrays in West Lake Hills",
+  "slug": "architectural-solar-arrays-west-lake-hills",
+  "primaryKeyword": "architectural solar arrays in west lake hills",
+  "categoryId": "961b1374-d455-4011-8e8b-1c5316e9f37b",
+  "categoryName": "Architectural Solar Arrays",
+  "categorySlug": "architectural-solar-arrays",
+  "tags": [
+    "west-lake-hills",
+    "architectural-solar-arrays"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book Your West Lake Hills Site Assessment",
+      "buttonLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20West%20Lake%20Hills",
+      "buttonText": "Book a Site Assessment",
+      "description": "See exactly what an architectural solar array could produce on your roof. Schedule a site assessment with Solstice Grid Systems and receive a fixed-scope proposal with production and savings projections."
+    },
+    "faqs": [
+      {
+        "answer": "Most residential systems range from $25,000 to $60,000 before incentives, depending on array size, roof complexity, and battery storage. Your site assessment produces a fixed-scope proposal with exact pricing and projected payback.",
+        "question": "How much do architectural solar arrays cost in West Lake Hills?"
+      },
+      {
+        "answer": "Yes. We specify low-profile black modules with flush mounting and concealed conduit, and we review the layout with you before installation so the array complements your architecture rather than detracting from it.",
+        "question": "Will solar panels look good on a custom or modern home?"
+      },
+      {
+        "answer": "Battery storage is not required, but it dramatically improves resilience during Central Texas outages and lets you use your solar power in the evening. We size storage around your critical loads and rate plan.",
+        "question": "Do I need battery storage with my solar array?"
+      },
+      {
+        "answer": "Most West Lake Hills residential installations are completed in two to four days on site. Permitting and utility interconnection typically add two to six weeks, which we manage entirely on your behalf.",
+        "question": "How long does installation take?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20West%20Lake%20Hills",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Architectural Solar Arrays in West Lake Hills",
+      "subheadline": "Solstice Grid Systems designs and installs architectural solar arrays in West Lake Hills that complement high-end rooflines while delivering serious energy output. Pair your array with whole-home battery storage for uninterrupted power."
+    },
+    "slots": {
+      "internalLinkHome": "Explore the full range of Solstice Grid Systems services on our homepage.",
+      "internalLinkContact": "Ready to start? Reach our team through the contact page.",
+      "internalLinkRoundRock": "Also serving nearby communities with architectural solar arrays in Round Rock.",
+      "internalLinkWestLakeHills": "See details on our West Lake Hills service area."
+    },
+    "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in West Lake Hills that complement high-end rooflines while delivering serious energy outp",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your West Lake Hills property to assess roof structure, shading, electrical capacity, and aesthetic goals, then model production across every roof plane."
+        },
+        {
+          "title": "Design and Permitting",
+          "stepNumber": 2,
+          "description": "Our engineers produce a fixed-scope proposal with array layout, battery sizing, and savings projections, then manage permitting, HOA review, and utility interconnection."
+        },
+        {
+          "title": "Installation and Verification",
+          "stepNumber": 3,
+          "description": "Certified crews install with concealed conduit and roof-integrated flashing, followed by commissioning, monitoring setup, and a first-cycle production verification report."
+        }
+      ],
+      "headline": "How We Deliver Your Solar Array"
+    },
+    "features": [
+      {
+        "title": "Architectural Roof Integration",
+        "description": "Low-profile, flush-mounted arrays engineered to follow your rooflines and preserve the character of West Lake Hills homes."
+      },
+      {
+        "title": "Whole-Home Battery Storage",
+        "description": "Lithium iron phosphate storage sized to your critical loads for seamless backup during grid outages."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Microgrid-ready wiring that coordinates EV charging with solar production and battery dispatch."
+      }
+    ],
+    "overview": [
+      "West Lake Hills homes demand solar that performs without compromising design. Solstice Grid Systems specializes in architectural solar arrays in West Lake Hills, engineering low-profile, flush-mounted and integrated roof arrays that follow the lines of modern and hill-country architecture. Every project begins with a structural and shading assessment so panel placement, string configuration, and inverter selection are tailored to your property's actual solar window.",
+      "Our approach goes beyond the array. We integrate whole-home lithium battery storage, EV-ready microgrid wiring, and optional commercial solar-plus-storage for properties with mixed use. Homeowners in West Lake Hills typically see meaningful utility bill reduction, stronger backup resilience during grid events, and a documented payback timeline before installation begins."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "stats": [
+          {
+            "label": "Typical annual utility bill offset",
+            "value": "Up to 70%"
+          },
+          {
+            "label": "Whole-home backup runtime with right-sized storage",
+            "value": "10+ hrs"
+          }
+        ],
+        "bullets": [
+          "Shade-modeled layouts for tree-lined lots",
+          "Low-profile modules matched to roof geometry",
+          "Battery sizing based on your critical load profile",
+          "Aesthetic review before any hardware is ordered"
+        ],
+        "eyebrow": "Local Context",
+        "heading": "Why West Lake Hills Homes Need Purpose-Built Solar Design",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "West Lake Hills properties often feature complex rooflines, mature tree canopies, and strict aesthetic expectations. Standard panel layouts frequently underperform or clash with the architecture. Our design team models irradiance across every roof plane, accounts for oak and cedar shading, and specifies premium low-profile modules that preserve sightlines from the street and surrounding greenbelt.",
+          "Texas grid volatility adds urgency. Outages during summer peaks and storm events make battery-backed solar a practical necessity, not a luxury. We size storage around your critical loads, from HVAC to home offices, so resilience is engineered rather than improvised."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Architectural array",
+              "Low-profile roof-integrated modules",
+              "Preserves home aesthetics"
+            ],
+            [
+              "Lithium battery storage",
+              "Stores excess solar for evening and outages",
+              "Whole-home resilience"
+            ],
+            [
+              "EV microgrid integration",
+              "Coordinates charging with solar production",
+              "Lower charging cost and grid independence"
+            ]
+          ],
+          "headers": [
+            "System Component",
+            "Function",
+            "Benefit"
+          ]
+        },
+        "bullets": [
+          "Module-level optimization for shaded roof planes",
+          "Hybrid inverter and LFP battery integration",
+          "Concealed conduit and code-compliant flashing",
+          "EV microgrid-ready electrical infrastructure"
+        ],
+        "eyebrow": "System Design",
+        "heading": "Technical Architecture of Our Solar and Storage Systems",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Each architectural solar array in West Lake Hills is engineered as an integrated system. We specify module-level power electronics for shade tolerance, hybrid inverters that manage solar, battery, and grid interaction, and lithium iron phosphate storage sized to your usage data. Conduit runs are concealed, flashing is roof-integrated, and mounting hardware is matched to standing seam, tile, or composition roofing.",
+          "For properties with EVs, we design microgrid-ready wiring that lets your vehicles, panels, and batteries operate as a coordinated energy network. Commercial clients receive the same rigor at larger scale, with demand-charge analysis and utility interconnection handled end to end."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical module performance warranty",
+            "value": "25 yr"
+          },
+          {
+            "label": "Time to verified production report",
+            "value": "1 cycle"
+          }
+        ],
+        "bullets": [
+          "As-built drawings and permit closeout documentation",
+          "First-cycle production verification against model",
+          "Monitoring setup with mobile access",
+          "Full warranty registration handled for you"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "What You Receive: Quantified Results and Deliverables",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Every engagement concludes with a documented performance package: as-built electrical drawings, production estimates validated against your actual consumption data, monitoring platform setup, and warranty registration for modules, inverters, and batteries. Homeowners receive a clear payback projection and expected monthly savings, not vague promises.",
+          "Post-installation, we verify production against the model during the first full billing cycle and tune battery dispatch settings to your rate plan. The result is a system that performs as designed from day one, with measurable savings you can track in your utility account."
+        ]
+      },
+      {
+        "id": "decide",
+        "bullets": [
+          "Module-level shading analysis included standard",
+          "HOA and architectural review support",
+          "Fixed-scope proposals with production guarantees",
+          "Local West Lake Hills permitting experience"
+        ],
+        "eyebrow": "Decision Guide",
+        "heading": "Choosing the Right Solar Partner in West Lake Hills",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all installers are equipped for architecturally sensitive properties. Ask whether a provider models shading at the module level, conceals conduit, and offers in-house battery design. Verify their experience with your roof type and their process for HOA and architectural review submissions common in West Lake Hills neighborhoods.",
+          "Solstice Grid Systems handles permitting, utility interconnection, and design review on your behalf, and we provide fixed-scope proposals with transparent production and savings estimates. If a competitor cannot show you a shade model or a battery sizing calculation, they are selling panels rather than engineering a system."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in West Lake Hills",
+        "href": "/service-areas/west-lake-hills",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "West Lake Hills",
+      "href": "/service-areas/west-lake-hills"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+  "seoMetadata": {
+    "h1": "Architectural Solar Arrays in West Lake Hills",
+    "firstH2": "Explore Architectural Solar Arrays in West Lake Hills",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/architectural-solar-arrays-west-lake-hills",
+        "name": "Architectural Solar Arrays in West Lake Hills",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Explore architectural solar arrays in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details...",
+        "serviceType": "architectural solar arrays in west lake hills"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much do architectural solar arrays cost in West Lake Hills?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most residential systems range from $25,000 to $60,000 before incentives, depending on array size, roof complexity, and battery storage. Your site assessment produces a fixed-scope proposal with exact pricing and projected payback.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will solar panels look good on a custom or modern home?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We specify low-profile black modules with flush mounting and concealed conduit, and we review the layout with you before installation so the array complements your architecture rather than detracting from it.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need battery storage with my solar array?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Battery storage is not required, but it dramatically improves resilience during Central Texas outages and lets you use your solar power in the evening. We size storage around your critical loads and rate plan.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most West Lake Hills residential installations are completed in two to four days on site. Permitting and utility interconnection typically add two to six weeks, which we manage entirely on your behalf.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Explore architectural solar arrays in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details..."
+      }
+    ],
+    "metaTitle": "Architectural solar arrays in west lake hills | Sols...",
+    "keywordDensity": 2.43,
+    "primaryKeyword": "architectural solar arrays in west lake hills",
+    "metaDescription": "Explore architectural solar arrays in west lake hills with clear specifications, transparent pricing, and verified quality. Review full details...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:50:55.408Z"
+}

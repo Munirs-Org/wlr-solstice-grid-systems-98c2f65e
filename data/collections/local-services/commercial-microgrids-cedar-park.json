@@ -1,0 +1,300 @@
+{
+  "id": "99c10448-24fb-459a-8169-f3e0332c6da5",
+  "title": "Commercial Microgrids in Cedar Park",
+  "slug": "commercial-microgrids-cedar-park",
+  "primaryKeyword": "commercial microgrids in cedar park",
+  "categoryId": "3f0948aa-0237-4039-94fd-6834328cd336",
+  "categoryName": "Commercial Microgrids",
+  "categorySlug": "commercial-microgrids",
+  "tags": [
+    "cedar-park",
+    "commercial-microgrids"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in Cedar Park",
+      "buttonLink": "/contact?service=Commercial%20Microgrids%20in%20Cedar%20Park",
+      "buttonText": "Book a Site Assessment",
+      "description": "Get a no-obligation load analysis, preliminary microgrid design, and transparent financial model for your Cedar Park commercial property. See your savings and resilience numbers before you commit."
+    },
+    "faqs": [
+      {
+        "answer": "A commercial microgrid combines on-site solar generation, lithium battery storage, and intelligent switching so your facility can generate, store, and dispatch its own power. During outages it islands from the utility grid automatically, keeping critical operations running without interruption.",
+        "question": "What is a commercial microgrid and how does it work?"
+      },
+      {
+        "answer": "Most Cedar Park commercial clients see demand charge reductions of 20 to 40 percent in the first year through solar offset and battery peak shaving. Exact savings depend on your load profile, which we model precisely during the site assessment.",
+        "question": "How much can a microgrid reduce energy costs in Cedar Park?"
+      },
+      {
+        "answer": "Yes. Solstice specializes in EV microgrid integration, using battery storage and smart load management to charge fleet vehicles without triggering demand charges or straining your electrical service.",
+        "question": "Can a microgrid support EV fleet charging?"
+      },
+      {
+        "answer": "Typical Cedar Park commercial projects run from assessment to commissioned system in a few months, depending on system size and permitting. Your site assessment includes a detailed project timeline with no surprises.",
+        "question": "How long does a commercial microgrid project take?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Commercial%20Microgrids%20in%20Cedar%20Park",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Commercial Microgrids in Cedar Park",
+      "subheadline": "Solstice Grid Systems engineers commercial microgrids in Cedar Park that pair architectural solar arrays with lithium battery storage for uninterrupted, resilient power. From design to commissioning, every system is built to verified standards and backed by dedicated client care."
+    },
+    "slots": {
+      "internal_link_home": "Learn more about Solstice Grid Systems on our homepage at /",
+      "internal_link_contact": "Reach our team directly through /contact",
+      "internal_link_service_area": "See our full Cedar Park service area details at /service-areas/cedar-park",
+      "internal_link_ev_integration": "Explore EV charger integration in Austin at /local-services/ev-charger-integration-austin"
+    },
+    "excerpt": "Solstice Grid Systems engineers commercial microgrids in Cedar Park that pair architectural solar arrays with lithium battery storage for uninterrupted, resilie",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Site Assessment",
+          "stepNumber": 1,
+          "description": "We visit your Cedar Park property to evaluate roof solar access, electrical infrastructure, and load characteristics, gathering the data needed for accurate system design."
+        },
+        {
+          "title": "Engineering & Financial Model",
+          "stepNumber": 2,
+          "description": "Our team architects the microgrid around your interval utility data, delivering preliminary sizing, outage resilience modeling, and a transparent savings and payback analysis."
+        },
+        {
+          "title": "Installation & Commissioning",
+          "stepNumber": 3,
+          "description": "Certified crews install the solar array, battery storage, and smart switchgear, then commission the system to verified interconnection standards and hand over monitoring access."
+        }
+      ],
+      "headline": "From Site Assessment to Commissioned Microgrid"
+    },
+    "features": [
+      {
+        "title": "Custom Architectural Solar Arrays",
+        "description": "Solar designed around your building's architecture, not a bolt-on template, maximizing generation while complementing your property's design."
+      },
+      {
+        "title": "Whole-Facility Lithium Storage",
+        "description": "Commercial-grade lithium battery systems sized to your load profile for peak shaving, demand reduction, and extended outage protection."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Managed EV charging woven into your microgrid so fleet and workplace charging never triggers costly demand spikes."
+      }
+    ],
+    "overview": [
+      "Commercial microgrids in Cedar Park give business owners control over rising energy costs and grid reliability. Solstice Grid Systems designs solar-plus-storage systems that generate, store, and dispatch power on site, keeping critical operations online during outages while reducing demand charges that inflate monthly utility bills.",
+      "Our methodology begins with a detailed load analysis and site assessment, mapping roof geometry, electrical infrastructure, and operational priorities. From there we architect a microgrid around custom solar arrays, lithium battery storage, and intelligent controls that island your facility from the grid when conditions demand it.",
+      "Clients across Cedar Park and the greater Austin area see measurable outcomes: lower peak demand charges, protection against outages, and a clear path toward sustainability goals. Every project is delivered with transparent performance modeling, so you know exactly what your microgrid will produce before installation begins."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical share of commercial bills from demand charges",
+            "value": "30-50%"
+          },
+          {
+            "label": "Microgrid monitoring and automatic islanding capability",
+            "value": "24/7"
+          }
+        ],
+        "bullets": [
+          "Cedar Park sits in one of the fastest-growing load zones on the Texas grid",
+          "Demand charges often drive 30 to 50 percent of commercial utility bills",
+          "Even brief outages can interrupt revenue, refrigeration, and data systems",
+          "On-site generation and storage provide a hedge against future rate increases"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Cedar Park Businesses Need Commercial Microgrids",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Cedar Park's rapid commercial growth has placed real strain on the regional grid. Businesses that depend on continuous power, from retail operations to light manufacturing, face increasing exposure to outages, voltage instability, and demand charges that can account for a significant share of monthly electricity spend.",
+          "A commercial microgrid solves this by treating your property as its own controllable energy ecosystem. Solar generation, battery storage, and smart switching work together to shave peaks, ride through outages, and reduce dependence on a grid that grows less predictable each season."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Architectural solar array",
+              "On-site generation",
+              "Offsets daytime load and demand charges"
+            ],
+            [
+              "Lithium battery storage",
+              "Energy shifting and backup",
+              "Rides through outages, shaves peaks"
+            ],
+            [
+              "Smart switchgear",
+              "Grid islanding",
+              "Automatic, seamless transition off-grid"
+            ],
+            [
+              "EV microgrid integration",
+              "Managed fleet charging",
+              "Charges vehicles without demand spikes"
+            ]
+          ],
+          "headers": [
+            "Component",
+            "Function",
+            "Benefit"
+          ]
+        },
+        "bullets": [
+          "Interval data analysis to right-size solar and storage capacity",
+          "Automatic transfer switching for seamless grid islanding",
+          "EV microgrid integration for fleet and workplace charging",
+          "Single-platform monitoring with remote performance diagnostics"
+        ],
+        "eyebrow": "Technical Architecture",
+        "heading": "How Solstice Builds Commercial Microgrids in Cedar Park",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every Solstice microgrid starts with a structural and electrical assessment of your Cedar Park property. We model roof solar access, panel capacity, and interval utility data to size the solar array and lithium battery bank around your actual load profile rather than generic assumptions.",
+          "The result is an integrated architecture: custom architectural solar arrays, whole-facility lithium storage, intelligent switchgear for seamless grid islanding, and optional EV microgrid integration for fleet charging. All components are commissioned to verified interconnection standards and monitored from a single control platform."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical first-year demand charge reduction",
+            "value": "20-40%"
+          },
+          {
+            "label": "Backup runtime for critical loads",
+            "value": "Hours"
+          },
+          {
+            "label": "Performance review cadence",
+            "value": "Quarterly"
+          }
+        ],
+        "bullets": [
+          "20-40% typical first-year demand charge reduction",
+          "Hours of backup runtime for critical loads during outages",
+          "Quarterly performance reviews against original model",
+          "Documented progress toward corporate sustainability targets"
+        ],
+        "eyebrow": "Quantified Results",
+        "heading": "Measurable Outcomes for Cedar Park Microgrid Clients",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Cedar Park commercial clients typically see demand charge reductions of 20 to 40 percent in the first year, driven by solar offset and battery peak shaving. Facilities with critical loads gain outage resilience measured in hours, not minutes, keeping operations, refrigeration, and IT systems running through extended grid events.",
+          "We deliver a full performance report at commissioning and quarterly reviews thereafter, comparing actual production and savings against the original model. This accountability ensures your microgrid continues to perform as promised and identifies optimization opportunities as your business grows."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "High daytime consumption paired with steep demand charges",
+          "Critical loads requiring outage protection",
+          "Usable roof or land area with good solar access",
+          "Fleet electrification plans that need managed charging"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "Is a Commercial Microgrid Right for Your Cedar Park Property?",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Candidates for commercial microgrids in Cedar Park typically share a few traits: high daytime energy use, significant demand charges, critical loads that cannot tolerate outages, and roof or land area suitable for solar. If your facility checks two or more of these boxes, a site assessment will quantify the opportunity.",
+          "Solstice Grid Systems provides that assessment at no obligation, including load analysis, preliminary system sizing, and a transparent financial model showing payback period and long-term savings. You will leave with clear numbers, not a sales pitch, and a realistic view of what resilience and savings look like for your property."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Cedar Park",
+        "href": "/service-areas/cedar-park",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Cedar Park",
+      "href": "/service-areas/cedar-park"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__product-grid__card-image-3.jpg",
+  "seoMetadata": {
+    "h1": "Commercial Microgrids in Cedar Park",
+    "firstH2": "Explore Commercial Microgrids In Cedar Park",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/commercial-microgrids-cedar-park",
+        "name": "Commercial Microgrids in Cedar Park",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover commercial microgrids in cedar park with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today.",
+        "serviceType": "commercial microgrids in cedar park"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is a commercial microgrid and how does it work?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A commercial microgrid combines on-site solar generation, lithium battery storage, and intelligent switching so your facility can generate, store, and dispatch its own power. During outages it islands from the utility grid automatically, keeping critical operations running without interruption.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How much can a microgrid reduce energy costs in Cedar Park?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Cedar Park commercial clients see demand charge reductions of 20 to 40 percent in the first year through solar offset and battery peak shaving. Exact savings depend on your load profile, which we model precisely during the site assessment.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can a microgrid support EV fleet charging?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Solstice specializes in EV microgrid integration, using battery storage and smart load management to charge fleet vehicles without triggering demand charges or straining your electrical service.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does a commercial microgrid project take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Typical Cedar Park commercial projects run from assessment to commissioned system in a few months, depending on system size and permitting. Your site assessment includes a detailed project timeline with no surprises.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover commercial microgrids in cedar park with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today."
+      }
+    ],
+    "metaTitle": "Solstice: Commercial Microgrids In Cedar Park (HQ) |...",
+    "keywordDensity": 2.43,
+    "primaryKeyword": "commercial microgrids in cedar park",
+    "metaDescription": "Discover commercial microgrids in cedar park with Solstice Grid Systems. Featuring verified standards and dedicated client care in Austin. Call today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:52:11.404Z"
+}

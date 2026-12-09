@@ -1,0 +1,279 @@
+{
+  "id": "aae064c1-381e-412b-a0c7-49cc89a9e08a",
+  "title": "Architectural Solar Arrays in Round Rock",
+  "slug": "architectural-solar-arrays-round-rock",
+  "primaryKeyword": "architectural solar arrays in round rock",
+  "categoryId": "961b1374-d455-4011-8e8b-1c5316e9f37b",
+  "categoryName": "Architectural Solar Arrays",
+  "categorySlug": "architectural-solar-arrays",
+  "tags": [
+    "round-rock",
+    "architectural-solar-arrays"
+  ],
+  "content": {
+    "cta": {
+      "headline": "Book a Site Assessment in Round Rock",
+      "buttonLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Round%20Rock",
+      "buttonText": "Book a Site Assessment",
+      "description": "Get a no-obligation site assessment from Solstice Grid Systems, including drone roof mapping, production modeling, and a transparent payback analysis for your property."
+    },
+    "faqs": [
+      {
+        "answer": "Most Round Rock residential systems range from $18,000 to $35,000 before the 30% federal tax credit, depending on array size, roof complexity, and whether battery storage is included. Every proposal is itemized with production modeling and payback projections.",
+        "question": "How much do architectural solar arrays in Round Rock cost?"
+      },
+      {
+        "answer": "Yes. We specialize in architectural integration: low-profile flush mounting, color-matched modules, and concealed conduit and inverters. The array is designed to complement your roofline rather than sit on top of it.",
+        "question": "Will solar panels look good on my roof?"
+      },
+      {
+        "answer": "Battery storage is optional but valuable in Round Rock. It provides backup power during grid outages, protects against peak-rate pricing, and enables EV charging from stored solar. We size storage to your outage priorities and consumption patterns.",
+        "question": "Do I need battery storage with my solar array?"
+      },
+      {
+        "answer": "Most residential projects are completed in one to three days on site once permits are approved. The full timeline from site assessment to interconnection typically runs four to eight weeks, largely driven by utility and city permitting.",
+        "question": "How long does installation take in Round Rock?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Architectural%20Solar%20Arrays%20in%20Round%20Rock",
+      "ctaText": "Book a Site Assessment",
+      "headline": "Architectural Solar Arrays in Round Rock",
+      "subheadline": "Solstice Grid Systems designs and installs architectural solar arrays in Round Rock that elevate your roofline while cutting energy costs. Pair your array with whole-home battery storage for true energy independence."
+    },
+    "slots": {
+      "internal_link_home": "Learn more about Solstice Grid Systems on our homepage at /",
+      "internal_link_contact": "Ready to talk? Reach our team at /contact",
+      "internal_link_cedar_park": "Also serving nearby communities: see our architectural solar arrays in Cedar Park at /local-services/architectural-solar-arrays-cedar-park",
+      "internal_link_round_rock": "Explore our full Round Rock coverage at /service-areas/round-rock"
+    },
+    "excerpt": "Solstice Grid Systems designs and installs architectural solar arrays in Round Rock that elevate your roofline while cutting energy costs. Pair your array with ",
+    "process": {
+      "steps": [
+        {
+          "title": "Site Assessment & Energy Modeling",
+          "stepNumber": 1,
+          "description": "We visit your Round Rock property to map the roof with drone imagery, analyze shading, review utility usage, and model production and payback scenarios."
+        },
+        {
+          "title": "Design, Engineering & Permitting",
+          "stepNumber": 2,
+          "description": "Our engineers produce stamped structural plans and architectural renderings, then manage permitting with the City of Round Rock and your utility."
+        },
+        {
+          "title": "Installation & Interconnection",
+          "stepNumber": 3,
+          "description": "Our licensed in-house crew installs the array, storage, and EV integration, then coordinates inspection and interconnection so your system starts producing."
+        }
+      ],
+      "headline": "Our Round Rock Solar Installation Process"
+    },
+    "features": [
+      {
+        "title": "Architectural Integration Design",
+        "description": "Flush-mounted, color-matched arrays engineered to complement your roofline, with concealed conduit and inverter placement that preserves your home's aesthetic."
+      },
+      {
+        "title": "Whole-Home Battery Backup",
+        "description": "Scalable lithium storage keeps critical loads running through grid outages and shifts consumption away from peak-rate hours for added savings."
+      },
+      {
+        "title": "EV Microgrid Integration",
+        "description": "Charge your electric vehicle directly from solar production with integrated Level 2 and bidirectional charging, managed by hybrid inverter controls."
+      }
+    ],
+    "overview": [
+      "Round Rock homeowners and businesses increasingly want solar that performs without compromising curb appeal. Solstice Grid Systems specializes in architectural solar arrays in Round Rock, engineering low-profile, flush-mounted arrays that integrate with standing seam metal, tile, and modern composition roofs. Every design is modeled against your actual consumption data, roof geometry, and Central Texas irradiance patterns to maximize production.",
+      "Our methodology begins with a detailed site assessment, including drone roof mapping, shading analysis, and electrical service evaluation. From there we produce a stamped structural plan, a production forecast, and a transparent payback model. Round Rock clients typically see 60 to 90 percent utility bill offset, with most residential systems reaching payback in 7 to 10 years under current federal incentives.",
+      "Beyond panels, we deliver whole-home lithium battery storage, EV microgrid integration, and commercial solar-plus-storage builds. That means backup power during grid outages, time-of-use optimization, and the ability to charge your EV directly from your roof. From permitting with the City of Round Rock to final interconnection, our in-house team manages every step."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "bullets": [
+          "Flush-mounted, low-profile racking matched to roof type",
+          "Color-matched modules for dark composition and metal roofs",
+          "Concealed conduit, inverters, and disconnects",
+          "Shading models built from drone imagery and LiDAR data"
+        ],
+        "eyebrow": "Context & Problem",
+        "heading": "Why Round Rock Properties Need Purpose-Built Solar Design",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Generic solar installations often treat the roof as an afterthought, resulting in bulky racking, visible conduit runs, and arrays that clash with a home's architecture. In Round Rock's competitive housing market, where modern builds and renovated mid-century homes dominate, that visual penalty is real. Poorly designed systems can also underperform due to shading from mature oaks and improper orientation.",
+          "Solstice Grid Systems approaches every project as an architectural integration first. We match module color and form factor to your roofing material, conceal conduit and inverters, and engineer mounting to preserve roof warranties. The result is an array that looks like it was designed with the home, not bolted onto it."
+        ]
+      },
+      {
+        "id": "architecture",
+        "table": {
+          "rows": [
+            [
+              "Architectural array",
+              "Bill offset and roofline integration",
+              "Facade and rooftop generation"
+            ],
+            [
+              "Lithium battery storage",
+              "Outage backup, time-of-use savings",
+              "Demand charge management"
+            ],
+            [
+              "EV microgrid",
+              "Solar-powered home charging",
+              "Fleet and tenant charging readiness"
+            ]
+          ],
+          "headers": [
+            "System Component",
+            "Residential Role",
+            "Commercial Role"
+          ]
+        },
+        "bullets": [
+          "Hybrid inverters supporting seamless battery backup",
+          "Scalable lithium storage from 10 kWh to whole-home multi-day",
+          "Level 2 and bidirectional EV charging integration",
+          "Commercial demand-charge reduction modeling included"
+        ],
+        "eyebrow": "System Design",
+        "heading": "Technical Architecture: Arrays, Storage, and EV Microgrids",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Each Round Rock project is engineered as an integrated energy system. High-efficiency modules feed hybrid inverters that manage solar production, whole-home lithium battery storage, and EV charging as one coordinated microgrid. During outages, your critical loads stay powered automatically; during peak-rate hours, stored solar displaces expensive grid draw.",
+          "For commercial properties, we design solar-plus-storage systems that reduce demand charges and provide resilience for tenant spaces. Every system includes production monitoring, so you can verify performance against the forecast we provide at proposal, and every installation is permitted and inspected to Round Rock and Austin Energy standards."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Typical annual utility bill offset",
+            "value": "60–90%"
+          },
+          {
+            "label": "Common residential payback window",
+            "value": "7–10 yrs"
+          },
+          {
+            "label": "Production and equipment warranty coverage",
+            "value": "25 yrs"
+          }
+        ],
+        "eyebrow": "Measurable Results",
+        "heading": "What Round Rock Clients Can Expect From Their Array",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "A properly designed architectural solar array in Round Rock produces reliably through Texas summers, when cooling loads and utility rates peak together. Our clients typically offset 60 to 90 percent of annual consumption, with battery-equipped homes trimming an additional 10 to 15 percent through time-of-use arbitrage and avoided peak pricing.",
+          "We quantify everything before you commit. Your proposal includes a 25-year production model, degradation assumptions, utility rate escalation scenarios, and available federal tax credits. Post-installation, monitoring dashboards let you compare actual output against forecast, and our workmanship warranty covers the installation itself, not just the equipment."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Verify in-house engineering and licensed electricians",
+          "Request 25-year production modeling, not just savings claims",
+          "Confirm roof warranty protection and workmanship coverage",
+          "Review completed local projects in Round Rock and Cedar Park"
+        ],
+        "eyebrow": "Decision Criteria",
+        "heading": "How to Choose a Solar Installer in Round Rock",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all solar contractors are equal. Ask whether the company self-performs installation or subcontracts, whether structural engineering is stamped in-house, and how they handle roof penetrations and warranty preservation. A design-first firm will show you production modeling and aesthetic renderings before asking for a signature.",
+          "Solstice Grid Systems handles assessment, design, permitting, installation, and interconnection with our own licensed team. We also serve neighboring communities, including our architectural solar arrays in Cedar Park, so you can review comparable local work. Start with a no-obligation site assessment and a clear, itemized proposal."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Austin, TX",
+      "West Lake Hills",
+      "Round Rock",
+      "Cedar Park"
+    ],
+    "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "All Services in Round Rock",
+        "href": "/service-areas/round-rock",
+        "kind": "service_area"
+      }
+    ],
+    "parentArea": {
+      "title": "Round Rock",
+      "href": "/service-areas/round-rock"
+    }
+  },
+  "featuredImageUrl": "/assets/images/home__hero__background.jpg",
+  "seoMetadata": {
+    "h1": "Architectural Solar Arrays in Round Rock",
+    "firstH2": "Explore Architectural Solar Arrays In Round Rock",
+    "schemas": [
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app/local-services/architectural-solar-arrays-round-rock",
+        "name": "Architectural Solar Arrays in Round Rock",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Solstice Grid Systems",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover architectural solar arrays in round rock with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+        "serviceType": "architectural solar arrays in round rock"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much do architectural solar arrays in Round Rock cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Round Rock residential systems range from $18,000 to $35,000 before the 30% federal tax credit, depending on array size, roof complexity, and whether battery storage is included. Every proposal is itemized with production modeling and payback projections.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will solar panels look good on my roof?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We specialize in architectural integration: low-profile flush mounting, color-matched modules, and concealed conduit and inverters. The array is designed to complement your roofline rather than sit on top of it.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need battery storage with my solar array?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Battery storage is optional but valuable in Round Rock. It provides backup power during grid outages, protects against peak-rate pricing, and enables EV charging from stored solar. We size storage to your outage priorities and consumption patterns.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How long does installation take in Round Rock?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most residential projects are completed in one to three days on site once permits are approved. The full timeline from site assessment to interconnection typically runs four to eight weeks, largely driven by utility and city permitting.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-solstice-grid-systems-98c2f65e.vercel.app",
+        "name": "Solstice Grid Systems",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover architectural solar arrays in round rock with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now."
+      }
+    ],
+    "metaTitle": "Architectural Solar Arrays In Round Rock: Solstice |...",
+    "keywordDensity": 2.42,
+    "primaryKeyword": "architectural solar arrays in round rock",
+    "metaDescription": "Discover architectural solar arrays in round rock with Solstice Grid Systems. Delivering dependable quality and verified care in Austin. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-09T19:50:44.280Z"
+}

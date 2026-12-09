@@ -1,0 +1,68 @@
+{
+  "postTypeSlug": "residential-solutions",
+  "routePrefix": "/residential-solutions",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-09T19:54:47.065Z",
+  "posts": [
+    {
+      "id": "4ea8f97d-c871-41a2-bdeb-bc5899f2362d",
+      "title": "Architectural Solar Arrays in Austin",
+      "slug": "architectural-solar-arrays",
+      "url": "/residential-solutions/architectural-solar-arrays",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Custom architectural solar arrays engineered to complement your home's design while delivering serious energy production.",
+      "featuredImageUrl": "/assets/cpt/e449d9b4d9e45dc5.webp",
+      "updatedAt": "2026-12-09T19:47:31.594Z"
+    },
+    {
+      "id": "5a6fcfc0-b7f6-4f71-8753-bfe976ec3f0c",
+      "title": "Whole Home Battery Storage in Austin",
+      "slug": "whole-home-battery-storage",
+      "url": "/residential-solutions/whole-home-battery-storage",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Keep your Austin home powered through outages, peak rates, and grid strain with intelligent lithium battery storage.",
+      "featuredImageUrl": "/assets/cpt/2c2add74ef193427.webp",
+      "updatedAt": "2026-12-09T19:47:49.859Z"
+    },
+    {
+      "id": "64894042-7376-4481-a5d6-49900a03ff8f",
+      "title": "Commercial Microgrids in Austin",
+      "slug": "commercial-microgrids",
+      "url": "/residential-solutions/commercial-microgrids",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Commercial microgrids engineered for resilience, efficiency, and long-term energy independence.",
+      "featuredImageUrl": "/assets/cpt/4b5ebb798f505bf9.webp",
+      "updatedAt": "2026-12-09T19:47:49.617Z"
+    },
+    {
+      "id": "9ff538fe-3375-42b3-8e30-021f506a28d0",
+      "title": "EV Charger Integration in Austin",
+      "slug": "ev-charger-integration",
+      "url": "/residential-solutions/ev-charger-integration",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Seamless EV charger integration designed around your home's architecture and electrical capacity.",
+      "featuredImageUrl": "/assets/cpt/c8cd34106fcc013e.webp",
+      "updatedAt": "2026-12-09T19:47:50.458Z"
+    },
+    {
+      "id": "566d54ad-a452-49dd-8406-29a36d87a312",
+      "title": "Solar Maintenance & Monitoring in Austin",
+      "slug": "solar-maintenance-and-monitoring",
+      "url": "/residential-solutions/solar-maintenance-and-monitoring",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Keep your solar array and battery storage performing at peak output year-round.",
+      "featuredImageUrl": "/assets/cpt/bb165b8359425684.webp",
+      "updatedAt": "2026-12-09T19:48:05.666Z"
+    }
+  ]
+}
